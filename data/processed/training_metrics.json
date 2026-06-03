@@ -1,0 +1,11 @@
+{
+  "arima": {
+    "MAE": 1116.31,
+    "RMSE": 1329.1,
+    "MAPE": 93.62
+  },
+  "trained_at": "2026-06-03T12:34:21.477389",
+  "category": "All",
+  "train_rows": 670,
+  "test_rows": 60
+}

@@ -1,0 +1,20 @@
+{
+  "predictions": [
+    {
+      "timestamp": "2026-06-03T12:37:14.106735",
+      "model": "arima",
+      "steps": 30,
+      "avg_pred": 2254.14,
+      "latency_ms": 9.0
+    },
+    {
+      "timestamp": "2026-06-03T13:07:13.421717",
+      "model": "arima",
+      "steps": 30,
+      "avg_pred": 2254.14,
+      "latency_ms": 20.0
+    }
+  ],
+  "requests": 2,
+  "errors": 0
+}

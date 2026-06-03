@@ -1,0 +1,2001 @@
+Date,Branch,Product_Category,Quantity,Sales
+2022-01-01,Branch C,Home & Lifestyle,102,511.28
+2022-01-01,Branch B,Health & Beauty,38,396.36
+2022-01-02,Branch C,Fashion,138,502.93
+2022-01-02,Branch C,Home & Lifestyle,123,462.0
+2022-01-02,Branch A,Fashion,24,703.6
+2022-01-03,Branch B,Fashion,125,352.1
+2022-01-04,Branch B,Health & Beauty,72,315.24
+2022-01-04,Branch C,Electronics,133,735.08
+2022-01-05,Branch A,Home & Lifestyle,56,435.66
+2022-01-05,Branch C,Health & Beauty,57,301.24
+2022-01-05,Branch B,Food & Beverages,27,550.54
+2022-01-06,Branch B,Fashion,97,445.72
+2022-01-07,Branch A,Fashion,92,468.51
+2022-01-07,Branch B,Electronics,102,744.82
+2022-01-07,Branch C,Home & Lifestyle,21,390.99
+2022-01-08,Branch C,Electronics,148,877.74
+2022-01-08,Branch A,Food & Beverages,77,712.59
+2022-01-08,Branch A,Food & Beverages,63,933.41
+2022-01-08,Branch A,Electronics,59,1339.96
+2022-01-09,Branch C,Fashion,127,524.0
+2022-01-09,Branch C,Home & Lifestyle,81,465.09
+2022-01-09,Branch B,Health & Beauty,79,488.03
+2022-01-10,Branch A,Fashion,132,452.76
+2022-01-11,Branch A,Home & Lifestyle,39,461.33
+2022-01-11,Branch A,Home & Lifestyle,78,441.2
+2022-01-12,Branch B,Health & Beauty,68,269.31
+2022-01-12,Branch C,Health & Beauty,77,274.52
+2022-01-13,Branch C,Home & Lifestyle,138,314.16
+2022-01-13,Branch B,Fashion,102,331.4
+2022-01-13,Branch B,Food & Beverages,139,630.56
+2022-01-13,Branch C,Electronics,125,783.76
+2022-01-13,Branch B,Fashion,132,391.82
+2022-01-13,Branch C,Home & Lifestyle,149,304.27
+2022-01-13,Branch C,Health & Beauty,7,309.69
+2022-01-14,Branch A,Fashion,25,655.66
+2022-01-14,Branch A,Home & Lifestyle,77,398.57
+2022-01-15,Branch C,Fashion,28,495.0
+2022-01-15,Branch B,Health & Beauty,15,360.46
+2022-01-15,Branch A,Food & Beverages,83,854.27
+2022-01-16,Branch C,Food & Beverages,28,461.18
+2022-01-16,Branch A,Electronics,35,1196.29
+2022-01-17,Branch B,Food & Beverages,6,624.67
+2022-01-17,Branch A,Home & Lifestyle,134,512.83
+2022-01-17,Branch C,Home & Lifestyle,66,302.02
+2022-01-18,Branch C,Electronics,142,638.56
+2022-01-18,Branch B,Electronics,84,974.84
+2022-01-18,Branch B,Food & Beverages,141,654.08
+2022-01-20,Branch B,Health & Beauty,5,240.29
+2022-01-20,Branch B,Electronics,112,869.69
+2022-01-21,Branch B,Electronics,31,866.26
+2022-01-23,Branch C,Electronics,146,785.6
+2022-01-24,Branch A,Health & Beauty,69,403.85
+2022-01-24,Branch A,Fashion,134,488.65
+2022-01-26,Branch B,Health & Beauty,18,269.25
+2022-01-26,Branch A,Electronics,110,1046.94
+2022-01-26,Branch B,Fashion,42,426.17
+2022-01-27,Branch C,Health & Beauty,132,290.36
+2022-01-27,Branch C,Fashion,80,382.55
+2022-01-27,Branch C,Home & Lifestyle,73,262.14
+2022-01-27,Branch A,Electronics,146,1046.71
+2022-01-27,Branch C,Electronics,12,631.21
+2022-01-27,Branch B,Home & Lifestyle,26,370.64
+2022-01-28,Branch B,Home & Lifestyle,149,420.61
+2022-01-28,Branch A,Health & Beauty,72,442.28
+2022-01-28,Branch C,Fashion,58,383.42
+2022-01-28,Branch B,Food & Beverages,106,564.69
+2022-01-30,Branch B,Electronics,51,1127.07
+2022-01-30,Branch B,Food & Beverages,32,580.09
+2022-01-30,Branch C,Home & Lifestyle,55,440.19
+2022-01-31,Branch C,Electronics,62,710.18
+2022-01-31,Branch B,Fashion,110,396.88
+2022-01-31,Branch B,Fashion,74,397.36
+2022-02-01,Branch A,Electronics,13,968.23
+2022-02-01,Branch A,Health & Beauty,10,386.65
+2022-02-01,Branch B,Fashion,141,470.29
+2022-02-02,Branch C,Fashion,130,338.18
+2022-02-02,Branch C,Home & Lifestyle,20,390.94
+2022-02-03,Branch B,Food & Beverages,74,710.98
+2022-02-03,Branch B,Food & Beverages,97,596.46
+2022-02-04,Branch A,Home & Lifestyle,128,271.32
+2022-02-04,Branch A,Food & Beverages,6,621.69
+2022-02-05,Branch B,Home & Lifestyle,9,485.38
+2022-02-05,Branch C,Home & Lifestyle,137,389.74
+2022-02-06,Branch B,Home & Lifestyle,146,468.99
+2022-02-06,Branch C,Food & Beverages,65,659.97
+2022-02-06,Branch A,Electronics,87,1138.93
+2022-02-06,Branch C,Home & Lifestyle,53,339.37
+2022-02-07,Branch B,Fashion,52,461.6
+2022-02-07,Branch A,Home & Lifestyle,89,389.18
+2022-02-08,Branch C,Fashion,73,419.04
+2022-02-08,Branch A,Electronics,108,1105.61
+2022-02-08,Branch A,Fashion,50,627.63
+2022-02-09,Branch A,Home & Lifestyle,116,534.61
+2022-02-09,Branch B,Health & Beauty,56,324.68
+2022-02-09,Branch B,Electronics,65,806.28
+2022-02-10,Branch C,Electronics,102,607.26
+2022-02-10,Branch C,Fashion,137,376.24
+2022-02-11,Branch B,Home & Lifestyle,13,334.13
+2022-02-12,Branch C,Fashion,144,584.52
+2022-02-12,Branch B,Home & Lifestyle,53,519.05
+2022-02-12,Branch A,Home & Lifestyle,105,484.36
+2022-02-13,Branch B,Food & Beverages,122,758.41
+2022-02-13,Branch C,Electronics,116,971.7
+2022-02-14,Branch B,Fashion,102,510.47
+2022-02-14,Branch C,Fashion,142,382.85
+2022-02-14,Branch A,Food & Beverages,142,729.56
+2022-02-14,Branch A,Food & Beverages,85,761.45
+2022-02-14,Branch B,Health & Beauty,87,316.92
+2022-02-15,Branch B,Home & Lifestyle,91,366.1
+2022-02-16,Branch C,Home & Lifestyle,72,354.23
+2022-02-16,Branch A,Home & Lifestyle,79,534.11
+2022-02-16,Branch B,Electronics,121,491.63
+2022-02-17,Branch B,Food & Beverages,80,384.22
+2022-02-17,Branch A,Electronics,85,1062.79
+2022-02-18,Branch A,Fashion,122,538.31
+2022-02-18,Branch A,Electronics,77,1349.56
+2022-02-18,Branch A,Health & Beauty,45,390.38
+2022-02-19,Branch A,Electronics,131,1233.22
+2022-02-19,Branch C,Fashion,128,425.96
+2022-02-20,Branch C,Food & Beverages,52,541.69
+2022-02-20,Branch B,Health & Beauty,23,521.8
+2022-02-20,Branch C,Fashion,73,593.67
+2022-02-21,Branch C,Health & Beauty,145,222.09
+2022-02-21,Branch C,Fashion,119,343.62
+2022-02-21,Branch B,Health & Beauty,37,329.69
+2022-02-21,Branch A,Home & Lifestyle,115,473.06
+2022-02-22,Branch C,Fashion,48,387.56
+2022-02-22,Branch A,Electronics,145,805.4
+2022-02-22,Branch B,Fashion,34,484.12
+2022-02-23,Branch C,Health & Beauty,33,268.4
+2022-02-24,Branch A,Home & Lifestyle,96,455.04
+2022-02-24,Branch B,Food & Beverages,22,615.35
+2022-02-25,Branch C,Fashion,127,357.84
+2022-02-25,Branch B,Food & Beverages,114,618.65
+2022-02-25,Branch A,Electronics,93,1314.23
+2022-02-25,Branch C,Fashion,145,415.64
+2022-02-26,Branch C,Electronics,14,1108.96
+2022-02-26,Branch B,Home & Lifestyle,47,555.25
+2022-02-26,Branch C,Health & Beauty,139,421.05
+2022-02-26,Branch C,Electronics,18,912.46
+2022-02-27,Branch A,Home & Lifestyle,79,591.14
+2022-02-27,Branch C,Electronics,106,866.36
+2022-02-28,Branch C,Health & Beauty,36,304.99
+2022-03-01,Branch A,Food & Beverages,116,910.17
+2022-03-01,Branch C,Fashion,111,435.23
+2022-03-01,Branch C,Home & Lifestyle,20,367.6
+2022-03-02,Branch C,Electronics,141,867.55
+2022-03-03,Branch B,Home & Lifestyle,78,305.34
+2022-03-03,Branch A,Fashion,13,501.41
+2022-03-04,Branch B,Home & Lifestyle,112,485.25
+2022-03-05,Branch C,Food & Beverages,124,535.69
+2022-03-05,Branch C,Electronics,57,884.68
+2022-03-06,Branch A,Fashion,91,697.58
+2022-03-06,Branch C,Electronics,132,1036.86
+2022-03-06,Branch C,Fashion,60,412.97
+2022-03-06,Branch A,Fashion,142,674.83
+2022-03-07,Branch B,Fashion,89,459.34
+2022-03-07,Branch B,Home & Lifestyle,18,438.58
+2022-03-07,Branch B,Electronics,88,1033.23
+2022-03-08,Branch B,Food & Beverages,94,706.74
+2022-03-08,Branch B,Fashion,23,388.99
+2022-03-09,Branch B,Fashion,127,473.06
+2022-03-09,Branch A,Fashion,130,470.34
+2022-03-11,Branch B,Fashion,82,447.94
+2022-03-11,Branch B,Health & Beauty,31,397.66
+2022-03-11,Branch A,Electronics,23,923.07
+2022-03-12,Branch C,Home & Lifestyle,7,501.3
+2022-03-12,Branch B,Electronics,84,1076.5
+2022-03-12,Branch C,Health & Beauty,37,422.47
+2022-03-13,Branch B,Health & Beauty,105,383.41
+2022-03-14,Branch C,Electronics,119,805.08
+2022-03-15,Branch A,Health & Beauty,92,485.18
+2022-03-15,Branch A,Health & Beauty,83,357.29
+2022-03-16,Branch A,Home & Lifestyle,148,408.1
+2022-03-16,Branch B,Food & Beverages,69,385.52
+2022-03-16,Branch A,Home & Lifestyle,22,449.74
+2022-03-17,Branch C,Health & Beauty,134,294.33
+2022-03-17,Branch A,Electronics,44,932.72
+2022-03-17,Branch B,Health & Beauty,101,228.93
+2022-03-17,Branch B,Electronics,81,927.13
+2022-03-18,Branch A,Health & Beauty,32,459.77
+2022-03-18,Branch A,Food & Beverages,55,610.3
+2022-03-19,Branch C,Health & Beauty,126,430.1
+2022-03-20,Branch C,Electronics,59,1029.08
+2022-03-21,Branch B,Food & Beverages,134,556.11
+2022-03-21,Branch B,Home & Lifestyle,114,308.76
+2022-03-21,Branch A,Home & Lifestyle,29,515.94
+2022-03-22,Branch C,Fashion,66,339.07
+2022-03-22,Branch B,Fashion,122,555.82
+2022-03-22,Branch B,Electronics,91,864.88
+2022-03-22,Branch B,Fashion,119,506.65
+2022-03-23,Branch B,Electronics,83,996.38
+2022-03-24,Branch B,Electronics,50,854.08
+2022-03-24,Branch C,Home & Lifestyle,39,315.19
+2022-03-24,Branch A,Health & Beauty,64,355.61
+2022-03-25,Branch B,Health & Beauty,12,290.75
+2022-03-26,Branch B,Health & Beauty,18,356.75
+2022-03-26,Branch B,Fashion,89,525.25
+2022-03-27,Branch C,Fashion,27,356.89
+2022-03-28,Branch C,Fashion,84,459.75
+2022-03-28,Branch C,Fashion,53,361.39
+2022-03-29,Branch C,Electronics,68,687.44
+2022-03-29,Branch A,Fashion,130,458.0
+2022-03-29,Branch C,Electronics,143,980.84
+2022-03-29,Branch A,Fashion,125,606.57
+2022-03-29,Branch A,Food & Beverages,67,573.08
+2022-03-30,Branch A,Health & Beauty,36,424.0
+2022-03-31,Branch A,Food & Beverages,50,524.39
+2022-03-31,Branch C,Fashion,138,439.34
+2022-03-31,Branch B,Home & Lifestyle,127,388.44
+2022-04-01,Branch A,Electronics,61,947.16
+2022-04-01,Branch A,Health & Beauty,133,299.49
+2022-04-01,Branch B,Fashion,85,389.78
+2022-04-01,Branch B,Food & Beverages,67,403.69
+2022-04-01,Branch A,Fashion,74,572.05
+2022-04-02,Branch B,Electronics,98,1092.56
+2022-04-03,Branch B,Electronics,46,1180.71
+2022-04-03,Branch C,Food & Beverages,30,497.12
+2022-04-03,Branch B,Food & Beverages,30,575.15
+2022-04-03,Branch A,Food & Beverages,131,1004.98
+2022-04-03,Branch A,Electronics,15,1046.25
+2022-04-04,Branch A,Food & Beverages,115,683.52
+2022-04-04,Branch A,Fashion,94,444.45
+2022-04-04,Branch C,Fashion,19,345.79
+2022-04-04,Branch C,Health & Beauty,10,239.79
+2022-04-05,Branch C,Health & Beauty,18,261.65
+2022-04-06,Branch C,Health & Beauty,44,279.08
+2022-04-06,Branch C,Electronics,69,813.68
+2022-04-06,Branch B,Electronics,51,928.42
+2022-04-06,Branch C,Home & Lifestyle,88,370.91
+2022-04-06,Branch A,Electronics,62,920.58
+2022-04-06,Branch A,Health & Beauty,134,377.44
+2022-04-06,Branch C,Fashion,96,318.54
+2022-04-06,Branch B,Home & Lifestyle,128,341.41
+2022-04-07,Branch B,Food & Beverages,40,696.61
+2022-04-07,Branch A,Fashion,95,484.08
+2022-04-07,Branch A,Fashion,96,617.1
+2022-04-08,Branch C,Electronics,143,664.56
+2022-04-09,Branch C,Electronics,38,841.37
+2022-04-09,Branch C,Food & Beverages,16,714.05
+2022-04-10,Branch B,Home & Lifestyle,48,448.99
+2022-04-10,Branch C,Electronics,115,743.75
+2022-04-10,Branch C,Health & Beauty,5,415.46
+2022-04-11,Branch B,Health & Beauty,24,362.32
+2022-04-11,Branch A,Home & Lifestyle,129,481.98
+2022-04-12,Branch C,Food & Beverages,146,521.22
+2022-04-12,Branch C,Electronics,144,808.06
+2022-04-12,Branch C,Health & Beauty,20,284.76
+2022-04-12,Branch C,Fashion,9,314.12
+2022-04-13,Branch C,Electronics,65,742.44
+2022-04-13,Branch B,Home & Lifestyle,22,311.3
+2022-04-13,Branch B,Food & Beverages,139,580.96
+2022-04-13,Branch A,Health & Beauty,73,386.36
+2022-04-13,Branch A,Food & Beverages,79,645.69
+2022-04-13,Branch A,Electronics,63,1123.73
+2022-04-14,Branch B,Health & Beauty,53,413.88
+2022-04-14,Branch C,Health & Beauty,141,254.17
+2022-04-15,Branch A,Fashion,29,485.31
+2022-04-15,Branch C,Electronics,35,808.23
+2022-04-15,Branch B,Electronics,37,800.35
+2022-04-15,Branch C,Home & Lifestyle,62,246.02
+2022-04-16,Branch C,Home & Lifestyle,75,464.88
+2022-04-16,Branch C,Home & Lifestyle,36,353.47
+2022-04-16,Branch B,Electronics,81,1035.91
+2022-04-17,Branch B,Home & Lifestyle,128,538.71
+2022-04-17,Branch A,Home & Lifestyle,65,565.89
+2022-04-17,Branch B,Home & Lifestyle,44,514.32
+2022-04-17,Branch C,Fashion,94,345.19
+2022-04-17,Branch C,Home & Lifestyle,59,463.75
+2022-04-17,Branch A,Home & Lifestyle,116,679.06
+2022-04-19,Branch C,Home & Lifestyle,96,301.29
+2022-04-19,Branch C,Food & Beverages,78,390.96
+2022-04-20,Branch C,Food & Beverages,133,514.39
+2022-04-20,Branch A,Fashion,96,545.61
+2022-04-20,Branch B,Home & Lifestyle,55,414.24
+2022-04-20,Branch B,Health & Beauty,30,451.07
+2022-04-21,Branch B,Home & Lifestyle,99,393.09
+2022-04-21,Branch C,Food & Beverages,17,461.56
+2022-04-21,Branch A,Electronics,103,999.12
+2022-04-22,Branch B,Fashion,15,403.17
+2022-04-22,Branch C,Home & Lifestyle,27,344.03
+2022-04-22,Branch C,Home & Lifestyle,66,373.57
+2022-04-22,Branch A,Electronics,47,1222.97
+2022-04-23,Branch B,Food & Beverages,65,674.17
+2022-04-23,Branch B,Health & Beauty,30,495.4
+2022-04-24,Branch C,Health & Beauty,69,342.97
+2022-04-24,Branch C,Fashion,43,597.95
+2022-04-24,Branch B,Electronics,124,1328.92
+2022-04-25,Branch A,Health & Beauty,144,366.49
+2022-04-26,Branch C,Fashion,113,314.12
+2022-04-27,Branch B,Fashion,121,418.72
+2022-04-27,Branch C,Electronics,92,865.23
+2022-04-27,Branch B,Electronics,143,909.68
+2022-04-28,Branch B,Food & Beverages,88,639.42
+2022-04-28,Branch B,Home & Lifestyle,62,381.03
+2022-04-28,Branch A,Home & Lifestyle,148,496.54
+2022-04-29,Branch B,Health & Beauty,72,268.84
+2022-04-29,Branch A,Food & Beverages,7,683.39
+2022-04-29,Branch B,Home & Lifestyle,19,350.03
+2022-04-29,Branch A,Home & Lifestyle,44,433.94
+2022-04-30,Branch A,Electronics,41,1348.03
+2022-04-30,Branch A,Food & Beverages,14,859.88
+2022-05-01,Branch C,Food & Beverages,101,626.22
+2022-05-01,Branch C,Fashion,67,529.24
+2022-05-02,Branch A,Electronics,42,1034.68
+2022-05-02,Branch B,Food & Beverages,31,702.38
+2022-05-03,Branch B,Fashion,22,432.27
+2022-05-03,Branch A,Fashion,115,645.84
+2022-05-03,Branch C,Health & Beauty,15,258.93
+2022-05-03,Branch C,Food & Beverages,50,391.57
+2022-05-03,Branch A,Fashion,6,490.93
+2022-05-03,Branch C,Home & Lifestyle,52,268.43
+2022-05-04,Branch B,Health & Beauty,47,335.04
+2022-05-04,Branch A,Home & Lifestyle,7,366.94
+2022-05-04,Branch C,Health & Beauty,85,212.42
+2022-05-04,Branch C,Home & Lifestyle,122,284.0
+2022-05-05,Branch B,Health & Beauty,123,327.28
+2022-05-05,Branch A,Food & Beverages,61,493.16
+2022-05-05,Branch B,Home & Lifestyle,55,309.79
+2022-05-05,Branch A,Home & Lifestyle,66,524.81
+2022-05-06,Branch B,Home & Lifestyle,141,402.67
+2022-05-06,Branch A,Food & Beverages,120,548.35
+2022-05-07,Branch A,Food & Beverages,120,726.64
+2022-05-08,Branch A,Fashion,121,751.94
+2022-05-08,Branch C,Health & Beauty,82,313.48
+2022-05-08,Branch B,Food & Beverages,146,486.63
+2022-05-09,Branch C,Electronics,141,539.69
+2022-05-09,Branch B,Food & Beverages,120,532.82
+2022-05-09,Branch B,Health & Beauty,86,286.19
+2022-05-10,Branch B,Home & Lifestyle,145,355.73
+2022-05-10,Branch A,Health & Beauty,98,367.21
+2022-05-11,Branch A,Fashion,102,511.53
+2022-05-12,Branch A,Fashion,87,376.01
+2022-05-12,Branch A,Fashion,100,533.82
+2022-05-12,Branch C,Home & Lifestyle,51,234.15
+2022-05-13,Branch C,Fashion,114,359.78
+2022-05-13,Branch A,Food & Beverages,56,577.85
+2022-05-13,Branch B,Home & Lifestyle,19,397.45
+2022-05-13,Branch A,Fashion,133,530.19
+2022-05-13,Branch C,Home & Lifestyle,132,433.71
+2022-05-14,Branch A,Fashion,100,439.1
+2022-05-15,Branch A,Electronics,88,1561.54
+2022-05-15,Branch A,Food & Beverages,69,951.68
+2022-05-15,Branch B,Fashion,129,506.34
+2022-05-15,Branch A,Food & Beverages,134,894.28
+2022-05-15,Branch A,Electronics,65,1391.57
+2022-05-16,Branch C,Electronics,75,946.51
+2022-05-16,Branch B,Home & Lifestyle,112,403.8
+2022-05-16,Branch C,Health & Beauty,137,279.36
+2022-05-16,Branch B,Electronics,66,840.81
+2022-05-16,Branch B,Health & Beauty,71,301.49
+2022-05-17,Branch B,Health & Beauty,121,390.28
+2022-05-18,Branch B,Food & Beverages,129,463.19
+2022-05-18,Branch B,Food & Beverages,140,520.07
+2022-05-18,Branch C,Home & Lifestyle,15,298.77
+2022-05-18,Branch B,Electronics,108,987.14
+2022-05-18,Branch C,Home & Lifestyle,141,406.71
+2022-05-18,Branch A,Electronics,89,995.96
+2022-05-18,Branch A,Food & Beverages,9,620.13
+2022-05-19,Branch B,Food & Beverages,75,496.43
+2022-05-19,Branch B,Fashion,87,415.1
+2022-05-19,Branch B,Health & Beauty,17,353.84
+2022-05-20,Branch A,Health & Beauty,111,381.97
+2022-05-20,Branch B,Food & Beverages,121,539.26
+2022-05-21,Branch C,Electronics,126,1049.49
+2022-05-21,Branch A,Electronics,125,1106.91
+2022-05-21,Branch A,Health & Beauty,62,537.04
+2022-05-21,Branch B,Electronics,88,1147.98
+2022-05-21,Branch B,Health & Beauty,41,370.35
+2022-05-22,Branch C,Health & Beauty,89,370.1
+2022-05-22,Branch C,Fashion,28,593.05
+2022-05-23,Branch B,Health & Beauty,63,213.28
+2022-05-23,Branch A,Fashion,11,435.39
+2022-05-23,Branch C,Home & Lifestyle,34,295.06
+2022-05-23,Branch A,Home & Lifestyle,142,401.27
+2022-05-24,Branch C,Health & Beauty,72,210.97
+2022-05-24,Branch B,Home & Lifestyle,86,433.72
+2022-05-24,Branch A,Electronics,120,929.97
+2022-05-24,Branch A,Health & Beauty,11,341.14
+2022-05-24,Branch C,Home & Lifestyle,130,341.24
+2022-05-25,Branch B,Food & Beverages,125,543.37
+2022-05-25,Branch C,Electronics,67,569.85
+2022-05-25,Branch B,Health & Beauty,99,289.07
+2022-05-26,Branch B,Electronics,92,918.35
+2022-05-26,Branch C,Food & Beverages,28,510.46
+2022-05-27,Branch C,Fashion,13,301.46
+2022-05-28,Branch C,Home & Lifestyle,107,445.51
+2022-05-28,Branch C,Fashion,116,452.35
+2022-05-28,Branch B,Fashion,5,596.3
+2022-05-28,Branch C,Fashion,60,338.57
+2022-05-29,Branch B,Home & Lifestyle,116,453.59
+2022-05-29,Branch A,Home & Lifestyle,81,544.51
+2022-05-29,Branch A,Home & Lifestyle,121,554.82
+2022-05-30,Branch A,Electronics,146,971.66
+2022-05-30,Branch C,Health & Beauty,126,286.22
+2022-05-30,Branch C,Electronics,68,869.66
+2022-05-30,Branch B,Health & Beauty,49,317.22
+2022-05-31,Branch C,Health & Beauty,120,311.37
+2022-06-01,Branch C,Health & Beauty,33,323.89
+2022-06-01,Branch C,Health & Beauty,13,286.72
+2022-06-01,Branch C,Fashion,99,309.62
+2022-06-01,Branch B,Fashion,143,428.06
+2022-06-01,Branch A,Electronics,26,883.29
+2022-06-01,Branch B,Health & Beauty,15,263.9
+2022-06-01,Branch C,Home & Lifestyle,30,324.88
+2022-06-02,Branch A,Health & Beauty,139,392.72
+2022-06-02,Branch C,Fashion,132,354.72
+2022-06-02,Branch B,Fashion,52,384.7
+2022-06-02,Branch C,Electronics,26,630.49
+2022-06-03,Branch C,Health & Beauty,19,268.25
+2022-06-03,Branch A,Health & Beauty,97,494.62
+2022-06-03,Branch A,Electronics,138,1180.26
+2022-06-04,Branch A,Fashion,31,769.19
+2022-06-04,Branch A,Fashion,11,693.85
+2022-06-05,Branch B,Fashion,40,394.02
+2022-06-05,Branch C,Electronics,105,819.95
+2022-06-05,Branch B,Health & Beauty,110,435.1
+2022-06-06,Branch A,Electronics,63,1062.38
+2022-06-06,Branch C,Fashion,22,325.28
+2022-06-06,Branch B,Health & Beauty,143,294.8
+2022-06-07,Branch C,Electronics,87,500.4
+2022-06-07,Branch B,Home & Lifestyle,18,276.36
+2022-06-08,Branch A,Electronics,60,582.76
+2022-06-08,Branch C,Fashion,62,319.54
+2022-06-09,Branch A,Electronics,98,1043.82
+2022-06-09,Branch A,Health & Beauty,120,304.57
+2022-06-10,Branch C,Health & Beauty,39,247.21
+2022-06-11,Branch B,Fashion,127,549.43
+2022-06-11,Branch C,Health & Beauty,97,329.0
+2022-06-11,Branch C,Fashion,129,396.85
+2022-06-11,Branch C,Food & Beverages,25,733.98
+2022-06-12,Branch B,Fashion,21,478.24
+2022-06-13,Branch B,Home & Lifestyle,114,279.89
+2022-06-13,Branch C,Food & Beverages,102,302.68
+2022-06-13,Branch B,Home & Lifestyle,142,396.98
+2022-06-14,Branch B,Electronics,42,639.92
+2022-06-14,Branch C,Food & Beverages,145,409.24
+2022-06-14,Branch A,Health & Beauty,69,275.98
+2022-06-15,Branch C,Fashion,146,328.04
+2022-06-15,Branch A,Electronics,20,963.07
+2022-06-16,Branch A,Health & Beauty,44,403.22
+2022-06-16,Branch C,Health & Beauty,150,252.82
+2022-06-16,Branch C,Fashion,70,373.37
+2022-06-16,Branch A,Health & Beauty,18,409.64
+2022-06-16,Branch B,Home & Lifestyle,81,328.58
+2022-06-16,Branch C,Electronics,36,790.75
+2022-06-16,Branch C,Health & Beauty,61,233.95
+2022-06-17,Branch B,Electronics,138,881.83
+2022-06-17,Branch A,Electronics,97,820.08
+2022-06-17,Branch B,Food & Beverages,11,609.02
+2022-06-18,Branch B,Food & Beverages,42,589.47
+2022-06-18,Branch A,Electronics,62,1354.82
+2022-06-18,Branch B,Health & Beauty,109,422.99
+2022-06-18,Branch B,Food & Beverages,104,799.96
+2022-06-19,Branch C,Home & Lifestyle,104,372.89
+2022-06-20,Branch B,Food & Beverages,29,451.74
+2022-06-20,Branch A,Home & Lifestyle,107,480.18
+2022-06-21,Branch C,Home & Lifestyle,34,298.08
+2022-06-21,Branch B,Electronics,112,803.13
+2022-06-21,Branch B,Fashion,126,363.29
+2022-06-21,Branch C,Electronics,121,588.36
+2022-06-21,Branch A,Home & Lifestyle,82,523.32
+2022-06-22,Branch B,Home & Lifestyle,131,303.03
+2022-06-22,Branch C,Electronics,48,569.73
+2022-06-23,Branch A,Electronics,82,775.74
+2022-06-23,Branch A,Electronics,14,808.31
+2022-06-23,Branch B,Home & Lifestyle,118,414.41
+2022-06-24,Branch A,Food & Beverages,96,696.53
+2022-06-24,Branch B,Home & Lifestyle,43,274.49
+2022-06-24,Branch C,Electronics,25,751.22
+2022-06-25,Branch C,Home & Lifestyle,91,401.82
+2022-06-25,Branch A,Electronics,91,1271.66
+2022-06-25,Branch C,Fashion,97,410.89
+2022-06-26,Branch C,Fashion,27,445.22
+2022-06-27,Branch C,Food & Beverages,45,429.1
+2022-06-27,Branch C,Home & Lifestyle,35,321.74
+2022-06-28,Branch A,Fashion,120,475.27
+2022-06-28,Branch B,Fashion,98,352.84
+2022-06-29,Branch C,Fashion,117,348.19
+2022-06-29,Branch A,Fashion,141,548.43
+2022-06-29,Branch C,Home & Lifestyle,22,292.71
+2022-06-29,Branch C,Health & Beauty,46,237.2
+2022-06-29,Branch A,Electronics,91,943.0
+2022-06-29,Branch B,Home & Lifestyle,118,376.51
+2022-06-30,Branch A,Food & Beverages,129,442.63
+2022-06-30,Branch A,Food & Beverages,18,623.43
+2022-06-30,Branch A,Home & Lifestyle,86,448.78
+2022-07-01,Branch B,Home & Lifestyle,14,331.25
+2022-07-01,Branch C,Food & Beverages,105,376.36
+2022-07-01,Branch B,Home & Lifestyle,97,435.37
+2022-07-01,Branch B,Food & Beverages,10,426.81
+2022-07-02,Branch C,Food & Beverages,81,583.02
+2022-07-02,Branch C,Fashion,32,324.56
+2022-07-02,Branch B,Electronics,39,942.35
+2022-07-03,Branch C,Home & Lifestyle,42,495.24
+2022-07-03,Branch B,Food & Beverages,32,544.53
+2022-07-03,Branch A,Food & Beverages,139,567.98
+2022-07-03,Branch B,Home & Lifestyle,147,353.82
+2022-07-03,Branch B,Health & Beauty,12,406.95
+2022-07-04,Branch B,Electronics,91,762.79
+2022-07-04,Branch C,Health & Beauty,79,254.09
+2022-07-04,Branch A,Electronics,129,1010.16
+2022-07-05,Branch C,Home & Lifestyle,47,280.27
+2022-07-07,Branch C,Health & Beauty,132,241.26
+2022-07-08,Branch C,Food & Beverages,139,439.67
+2022-07-08,Branch C,Food & Beverages,134,360.24
+2022-07-08,Branch B,Fashion,126,322.45
+2022-07-09,Branch B,Fashion,5,474.82
+2022-07-09,Branch A,Home & Lifestyle,98,487.61
+2022-07-10,Branch B,Electronics,146,958.75
+2022-07-10,Branch A,Electronics,80,1175.71
+2022-07-10,Branch C,Fashion,106,458.36
+2022-07-11,Branch B,Fashion,147,438.66
+2022-07-11,Branch C,Food & Beverages,139,371.62
+2022-07-11,Branch C,Electronics,65,855.04
+2022-07-11,Branch C,Food & Beverages,83,381.53
+2022-07-12,Branch A,Health & Beauty,52,346.42
+2022-07-12,Branch B,Food & Beverages,43,503.48
+2022-07-12,Branch A,Fashion,60,514.37
+2022-07-12,Branch B,Health & Beauty,109,356.99
+2022-07-12,Branch C,Fashion,97,369.04
+2022-07-13,Branch C,Food & Beverages,13,471.98
+2022-07-14,Branch A,Fashion,136,401.49
+2022-07-15,Branch A,Food & Beverages,68,399.15
+2022-07-16,Branch A,Health & Beauty,44,544.79
+2022-07-16,Branch A,Electronics,147,1217.94
+2022-07-16,Branch A,Fashion,75,638.6
+2022-07-17,Branch A,Food & Beverages,68,839.22
+2022-07-17,Branch A,Food & Beverages,28,723.2
+2022-07-17,Branch A,Fashion,96,594.11
+2022-07-18,Branch B,Home & Lifestyle,117,267.44
+2022-07-18,Branch A,Health & Beauty,150,358.97
+2022-07-18,Branch B,Fashion,120,475.34
+2022-07-18,Branch A,Food & Beverages,11,586.62
+2022-07-19,Branch A,Home & Lifestyle,135,425.15
+2022-07-20,Branch C,Home & Lifestyle,67,224.98
+2022-07-20,Branch A,Electronics,81,1022.54
+2022-07-21,Branch B,Food & Beverages,72,356.66
+2022-07-22,Branch C,Home & Lifestyle,25,297.49
+2022-07-23,Branch B,Food & Beverages,138,687.28
+2022-07-23,Branch C,Health & Beauty,72,364.56
+2022-07-23,Branch A,Food & Beverages,16,705.2
+2022-07-23,Branch C,Home & Lifestyle,107,383.38
+2022-07-23,Branch A,Home & Lifestyle,67,730.34
+2022-07-24,Branch A,Health & Beauty,72,382.36
+2022-07-24,Branch C,Home & Lifestyle,68,283.34
+2022-07-24,Branch A,Food & Beverages,57,669.09
+2022-07-25,Branch B,Fashion,150,393.61
+2022-07-25,Branch A,Electronics,75,939.52
+2022-07-25,Branch C,Home & Lifestyle,74,179.85
+2022-07-27,Branch C,Fashion,62,389.09
+2022-07-28,Branch C,Home & Lifestyle,71,248.58
+2022-07-28,Branch B,Home & Lifestyle,41,313.32
+2022-07-31,Branch A,Health & Beauty,68,415.04
+2022-07-31,Branch A,Electronics,138,1261.57
+2022-07-31,Branch B,Fashion,10,632.25
+2022-08-01,Branch C,Health & Beauty,72,216.43
+2022-08-01,Branch B,Fashion,139,381.01
+2022-08-01,Branch C,Health & Beauty,64,266.98
+2022-08-01,Branch A,Health & Beauty,42,297.08
+2022-08-03,Branch C,Home & Lifestyle,59,308.97
+2022-08-04,Branch C,Electronics,59,549.37
+2022-08-04,Branch C,Health & Beauty,31,247.03
+2022-08-04,Branch B,Electronics,98,763.52
+2022-08-04,Branch C,Health & Beauty,113,227.78
+2022-08-05,Branch C,Health & Beauty,84,244.24
+2022-08-05,Branch A,Health & Beauty,15,354.61
+2022-08-07,Branch C,Electronics,89,958.57
+2022-08-08,Branch A,Electronics,76,991.62
+2022-08-08,Branch A,Home & Lifestyle,74,411.19
+2022-08-08,Branch C,Health & Beauty,126,244.49
+2022-08-08,Branch C,Fashion,91,300.61
+2022-08-09,Branch C,Food & Beverages,93,353.29
+2022-08-09,Branch B,Health & Beauty,28,251.05
+2022-08-09,Branch B,Fashion,63,356.59
+2022-08-09,Branch B,Fashion,29,291.53
+2022-08-11,Branch A,Home & Lifestyle,5,329.8
+2022-08-11,Branch B,Health & Beauty,90,228.37
+2022-08-11,Branch B,Fashion,84,366.52
+2022-08-12,Branch B,Electronics,138,856.63
+2022-08-12,Branch B,Electronics,99,821.38
+2022-08-12,Branch B,Food & Beverages,68,470.16
+2022-08-13,Branch C,Electronics,19,634.88
+2022-08-13,Branch C,Electronics,69,821.37
+2022-08-13,Branch C,Health & Beauty,69,336.73
+2022-08-14,Branch B,Home & Lifestyle,19,368.27
+2022-08-14,Branch B,Home & Lifestyle,76,463.44
+2022-08-14,Branch B,Home & Lifestyle,45,310.65
+2022-08-15,Branch B,Health & Beauty,83,227.04
+2022-08-15,Branch B,Health & Beauty,24,324.9
+2022-08-16,Branch A,Health & Beauty,63,292.08
+2022-08-16,Branch B,Health & Beauty,10,271.91
+2022-08-16,Branch B,Electronics,105,787.01
+2022-08-17,Branch A,Health & Beauty,107,450.32
+2022-08-17,Branch A,Food & Beverages,81,543.58
+2022-08-17,Branch C,Electronics,39,677.86
+2022-08-17,Branch C,Food & Beverages,107,409.66
+2022-08-18,Branch C,Electronics,137,622.56
+2022-08-18,Branch B,Home & Lifestyle,83,301.92
+2022-08-19,Branch A,Fashion,35,489.37
+2022-08-19,Branch B,Electronics,73,599.85
+2022-08-19,Branch A,Electronics,10,957.31
+2022-08-20,Branch C,Electronics,84,918.43
+2022-08-21,Branch B,Electronics,78,1106.81
+2022-08-22,Branch B,Electronics,79,695.35
+2022-08-22,Branch A,Electronics,118,906.38
+2022-08-23,Branch C,Home & Lifestyle,10,239.43
+2022-08-23,Branch A,Electronics,107,805.26
+2022-08-23,Branch A,Electronics,118,943.66
+2022-08-23,Branch B,Food & Beverages,31,414.01
+2022-08-24,Branch B,Health & Beauty,30,324.11
+2022-08-24,Branch A,Home & Lifestyle,126,381.46
+2022-08-24,Branch A,Fashion,138,501.88
+2022-08-25,Branch B,Home & Lifestyle,30,322.9
+2022-08-26,Branch C,Electronics,110,643.4
+2022-08-26,Branch C,Fashion,100,384.04
+2022-08-26,Branch A,Health & Beauty,71,349.04
+2022-08-27,Branch C,Electronics,7,885.62
+2022-08-27,Branch A,Electronics,144,1035.7
+2022-08-27,Branch C,Health & Beauty,10,334.99
+2022-08-27,Branch A,Fashion,76,596.83
+2022-08-28,Branch A,Electronics,44,1105.09
+2022-08-28,Branch C,Home & Lifestyle,86,363.75
+2022-08-29,Branch A,Food & Beverages,27,454.08
+2022-08-29,Branch C,Health & Beauty,104,204.33
+2022-08-30,Branch A,Food & Beverages,140,630.29
+2022-08-30,Branch C,Fashion,88,270.94
+2022-08-31,Branch A,Health & Beauty,110,337.43
+2022-08-31,Branch C,Fashion,56,259.73
+2022-08-31,Branch A,Home & Lifestyle,94,398.99
+2022-08-31,Branch C,Home & Lifestyle,73,279.46
+2022-08-31,Branch A,Fashion,129,396.0
+2022-09-01,Branch B,Electronics,47,804.87
+2022-09-01,Branch A,Food & Beverages,86,531.42
+2022-09-01,Branch A,Home & Lifestyle,126,381.85
+2022-09-01,Branch A,Food & Beverages,105,586.38
+2022-09-02,Branch C,Health & Beauty,145,258.67
+2022-09-03,Branch C,Electronics,77,881.72
+2022-09-04,Branch C,Health & Beauty,114,262.09
+2022-09-04,Branch A,Food & Beverages,30,585.48
+2022-09-04,Branch A,Home & Lifestyle,8,490.33
+2022-09-05,Branch B,Health & Beauty,113,298.36
+2022-09-06,Branch A,Electronics,115,785.95
+2022-09-06,Branch B,Health & Beauty,89,186.03
+2022-09-06,Branch B,Fashion,53,412.68
+2022-09-06,Branch A,Home & Lifestyle,62,349.08
+2022-09-07,Branch C,Health & Beauty,146,235.62
+2022-09-07,Branch A,Health & Beauty,46,368.67
+2022-09-07,Branch A,Food & Beverages,32,645.88
+2022-09-08,Branch B,Electronics,45,775.43
+2022-09-08,Branch A,Health & Beauty,31,317.28
+2022-09-08,Branch C,Food & Beverages,107,385.9
+2022-09-08,Branch B,Home & Lifestyle,23,353.44
+2022-09-08,Branch A,Fashion,98,521.56
+2022-09-08,Branch C,Fashion,149,333.0
+2022-09-09,Branch C,Home & Lifestyle,106,229.46
+2022-09-10,Branch A,Electronics,116,1023.38
+2022-09-10,Branch A,Fashion,75,608.63
+2022-09-11,Branch C,Electronics,90,890.39
+2022-09-11,Branch A,Food & Beverages,17,757.79
+2022-09-12,Branch A,Health & Beauty,142,363.49
+2022-09-12,Branch A,Home & Lifestyle,111,382.64
+2022-09-12,Branch A,Electronics,85,543.67
+2022-09-14,Branch A,Home & Lifestyle,75,275.66
+2022-09-14,Branch A,Food & Beverages,11,513.97
+2022-09-15,Branch B,Health & Beauty,137,195.63
+2022-09-15,Branch C,Food & Beverages,63,377.43
+2022-09-15,Branch A,Fashion,55,384.97
+2022-09-16,Branch B,Electronics,106,581.71
+2022-09-18,Branch A,Electronics,81,1345.19
+2022-09-19,Branch A,Food & Beverages,77,479.48
+2022-09-19,Branch C,Food & Beverages,124,348.69
+2022-09-20,Branch C,Health & Beauty,121,239.92
+2022-09-20,Branch A,Health & Beauty,145,419.49
+2022-09-21,Branch A,Food & Beverages,49,525.75
+2022-09-21,Branch C,Home & Lifestyle,69,163.69
+2022-09-21,Branch B,Food & Beverages,110,405.66
+2022-09-22,Branch C,Home & Lifestyle,51,328.02
+2022-09-22,Branch B,Health & Beauty,117,267.54
+2022-09-22,Branch A,Home & Lifestyle,137,342.45
+2022-09-22,Branch B,Fashion,120,499.3
+2022-09-22,Branch A,Home & Lifestyle,108,396.24
+2022-09-23,Branch A,Food & Beverages,23,561.64
+2022-09-23,Branch B,Fashion,104,364.15
+2022-09-24,Branch C,Home & Lifestyle,125,412.61
+2022-09-24,Branch B,Electronics,59,1202.31
+2022-09-25,Branch A,Fashion,134,607.21
+2022-09-25,Branch B,Health & Beauty,119,389.21
+2022-09-25,Branch B,Fashion,88,436.66
+2022-09-25,Branch C,Electronics,65,822.32
+2022-09-26,Branch B,Fashion,59,333.7
+2022-09-26,Branch A,Home & Lifestyle,116,338.74
+2022-09-27,Branch C,Home & Lifestyle,150,306.17
+2022-09-27,Branch C,Home & Lifestyle,114,256.03
+2022-09-27,Branch A,Fashion,66,463.82
+2022-09-27,Branch C,Electronics,121,577.77
+2022-09-28,Branch C,Food & Beverages,121,457.4
+2022-09-29,Branch B,Electronics,113,716.13
+2022-09-29,Branch C,Home & Lifestyle,113,196.94
+2022-09-29,Branch B,Home & Lifestyle,106,318.3
+2022-09-29,Branch C,Electronics,81,559.57
+2022-09-29,Branch B,Health & Beauty,81,237.26
+2022-09-29,Branch C,Home & Lifestyle,63,335.08
+2022-09-29,Branch A,Health & Beauty,112,284.04
+2022-09-29,Branch A,Electronics,22,795.34
+2022-09-30,Branch B,Food & Beverages,144,466.25
+2022-10-01,Branch B,Electronics,7,1222.17
+2022-10-01,Branch A,Electronics,81,1702.85
+2022-10-01,Branch C,Electronics,33,684.11
+2022-10-02,Branch C,Electronics,143,905.02
+2022-10-02,Branch B,Home & Lifestyle,15,393.42
+2022-10-02,Branch A,Health & Beauty,150,521.5
+2022-10-02,Branch B,Health & Beauty,21,387.41
+2022-10-03,Branch B,Home & Lifestyle,92,348.77
+2022-10-04,Branch A,Health & Beauty,27,293.81
+2022-10-04,Branch C,Home & Lifestyle,143,311.63
+2022-10-04,Branch A,Electronics,37,1259.05
+2022-10-04,Branch C,Home & Lifestyle,40,443.64
+2022-10-04,Branch B,Food & Beverages,70,554.82
+2022-10-05,Branch A,Home & Lifestyle,100,543.67
+2022-10-05,Branch A,Food & Beverages,76,766.48
+2022-10-05,Branch B,Electronics,138,1051.56
+2022-10-05,Branch B,Electronics,64,1015.47
+2022-10-06,Branch B,Home & Lifestyle,58,361.06
+2022-10-06,Branch B,Fashion,112,501.83
+2022-10-06,Branch C,Fashion,39,325.75
+2022-10-06,Branch B,Fashion,129,385.27
+2022-10-06,Branch B,Electronics,143,922.43
+2022-10-07,Branch A,Electronics,128,1020.32
+2022-10-07,Branch A,Health & Beauty,75,379.26
+2022-10-07,Branch A,Food & Beverages,89,805.23
+2022-10-07,Branch A,Electronics,116,1084.35
+2022-10-08,Branch B,Electronics,80,970.88
+2022-10-09,Branch C,Food & Beverages,95,652.31
+2022-10-09,Branch A,Home & Lifestyle,78,711.19
+2022-10-09,Branch C,Food & Beverages,24,527.35
+2022-10-10,Branch B,Electronics,134,712.74
+2022-10-10,Branch B,Electronics,106,540.95
+2022-10-10,Branch A,Food & Beverages,121,656.44
+2022-10-10,Branch A,Electronics,104,1125.85
+2022-10-11,Branch A,Health & Beauty,143,345.73
+2022-10-11,Branch B,Electronics,70,1018.39
+2022-10-11,Branch B,Electronics,53,815.35
+2022-10-11,Branch A,Health & Beauty,33,379.79
+2022-10-11,Branch C,Food & Beverages,68,480.01
+2022-10-12,Branch B,Electronics,25,777.72
+2022-10-12,Branch A,Health & Beauty,91,426.7
+2022-10-12,Branch A,Home & Lifestyle,116,520.14
+2022-10-12,Branch A,Electronics,25,970.54
+2022-10-13,Branch C,Food & Beverages,31,497.92
+2022-10-13,Branch B,Health & Beauty,24,325.27
+2022-10-14,Branch A,Electronics,60,1235.02
+2022-10-14,Branch B,Home & Lifestyle,25,278.28
+2022-10-14,Branch B,Health & Beauty,112,276.04
+2022-10-15,Branch C,Home & Lifestyle,48,391.02
+2022-10-15,Branch A,Fashion,140,555.55
+2022-10-15,Branch A,Food & Beverages,124,782.85
+2022-10-17,Branch A,Food & Beverages,132,677.48
+2022-10-17,Branch A,Home & Lifestyle,100,504.12
+2022-10-18,Branch C,Home & Lifestyle,90,401.89
+2022-10-18,Branch B,Home & Lifestyle,43,462.38
+2022-10-19,Branch A,Health & Beauty,74,390.88
+2022-10-19,Branch A,Fashion,17,546.69
+2022-10-19,Branch B,Electronics,135,1032.82
+2022-10-19,Branch B,Home & Lifestyle,139,312.0
+2022-10-20,Branch C,Food & Beverages,27,401.4
+2022-10-20,Branch B,Food & Beverages,89,415.98
+2022-10-21,Branch A,Food & Beverages,134,506.31
+2022-10-21,Branch C,Home & Lifestyle,19,334.42
+2022-10-21,Branch A,Home & Lifestyle,115,363.09
+2022-10-21,Branch A,Home & Lifestyle,95,421.67
+2022-10-21,Branch B,Health & Beauty,39,411.15
+2022-10-21,Branch B,Food & Beverages,37,527.81
+2022-10-22,Branch C,Home & Lifestyle,45,477.93
+2022-10-22,Branch A,Home & Lifestyle,144,673.0
+2022-10-22,Branch A,Fashion,92,584.12
+2022-10-22,Branch C,Electronics,95,1027.32
+2022-10-23,Branch C,Health & Beauty,35,465.45
+2022-10-23,Branch A,Electronics,36,1224.33
+2022-10-24,Branch A,Food & Beverages,81,842.79
+2022-10-24,Branch C,Health & Beauty,50,270.65
+2022-10-24,Branch B,Home & Lifestyle,24,347.56
+2022-10-25,Branch B,Home & Lifestyle,112,466.58
+2022-10-25,Branch A,Electronics,25,1063.53
+2022-10-26,Branch C,Fashion,67,318.11
+2022-10-26,Branch A,Health & Beauty,78,352.25
+2022-10-26,Branch A,Food & Beverages,10,551.82
+2022-10-27,Branch B,Home & Lifestyle,99,412.45
+2022-10-28,Branch C,Home & Lifestyle,97,241.71
+2022-10-28,Branch B,Health & Beauty,121,263.31
+2022-10-28,Branch A,Fashion,37,492.33
+2022-10-29,Branch B,Food & Beverages,121,627.38
+2022-10-29,Branch B,Home & Lifestyle,115,609.08
+2022-10-29,Branch A,Electronics,145,1296.23
+2022-10-29,Branch B,Food & Beverages,136,650.84
+2022-10-30,Branch A,Food & Beverages,145,1007.17
+2022-10-30,Branch C,Electronics,34,937.29
+2022-10-30,Branch B,Food & Beverages,34,816.38
+2022-10-31,Branch B,Fashion,17,388.83
+2022-11-01,Branch C,Fashion,83,427.5
+2022-11-01,Branch A,Fashion,72,631.89
+2022-11-02,Branch A,Electronics,78,1135.15
+2022-11-02,Branch C,Food & Beverages,128,390.41
+2022-11-02,Branch C,Electronics,7,657.2
+2022-11-03,Branch B,Food & Beverages,97,614.26
+2022-11-03,Branch C,Electronics,147,659.0
+2022-11-03,Branch C,Fashion,32,379.97
+2022-11-03,Branch A,Fashion,79,499.34
+2022-11-04,Branch A,Food & Beverages,10,676.36
+2022-11-04,Branch C,Fashion,36,422.11
+2022-11-04,Branch A,Home & Lifestyle,51,367.01
+2022-11-04,Branch A,Health & Beauty,85,449.23
+2022-11-04,Branch C,Health & Beauty,123,175.1
+2022-11-04,Branch A,Home & Lifestyle,107,409.89
+2022-11-05,Branch B,Home & Lifestyle,64,515.82
+2022-11-05,Branch B,Home & Lifestyle,5,398.05
+2022-11-06,Branch A,Home & Lifestyle,61,568.88
+2022-11-06,Branch A,Fashion,128,807.35
+2022-11-07,Branch A,Health & Beauty,53,518.27
+2022-11-07,Branch B,Electronics,43,798.79
+2022-11-08,Branch B,Food & Beverages,29,620.89
+2022-11-08,Branch B,Health & Beauty,115,345.52
+2022-11-09,Branch C,Food & Beverages,86,355.98
+2022-11-11,Branch C,Electronics,37,555.48
+2022-11-11,Branch A,Fashion,133,585.9
+2022-11-11,Branch A,Food & Beverages,66,610.14
+2022-11-12,Branch B,Electronics,136,1092.32
+2022-11-12,Branch A,Fashion,61,751.6
+2022-11-12,Branch B,Food & Beverages,96,723.07
+2022-11-12,Branch B,Electronics,35,1398.13
+2022-11-12,Branch B,Food & Beverages,32,712.15
+2022-11-13,Branch C,Fashion,88,429.01
+2022-11-13,Branch C,Home & Lifestyle,39,444.97
+2022-11-13,Branch C,Health & Beauty,35,350.17
+2022-11-14,Branch C,Fashion,125,452.12
+2022-11-14,Branch C,Fashion,66,456.69
+2022-11-14,Branch C,Fashion,144,380.16
+2022-11-15,Branch B,Fashion,30,355.84
+2022-11-16,Branch C,Fashion,106,372.21
+2022-11-16,Branch C,Electronics,119,798.52
+2022-11-16,Branch C,Electronics,150,876.63
+2022-11-17,Branch A,Health & Beauty,83,475.23
+2022-11-17,Branch C,Electronics,93,892.21
+2022-11-17,Branch C,Food & Beverages,6,479.3
+2022-11-17,Branch B,Home & Lifestyle,142,360.34
+2022-11-18,Branch B,Health & Beauty,73,333.87
+2022-11-18,Branch A,Fashion,86,436.25
+2022-11-18,Branch A,Food & Beverages,127,692.93
+2022-11-19,Branch A,Health & Beauty,41,545.55
+2022-11-19,Branch A,Fashion,106,588.54
+2022-11-20,Branch B,Home & Lifestyle,141,558.84
+2022-11-20,Branch B,Electronics,137,1288.62
+2022-11-20,Branch C,Electronics,74,1085.32
+2022-11-20,Branch C,Food & Beverages,8,802.37
+2022-11-20,Branch B,Electronics,69,1209.88
+2022-11-21,Branch B,Food & Beverages,28,486.35
+2022-11-22,Branch B,Electronics,64,938.55
+2022-11-22,Branch C,Home & Lifestyle,135,293.07
+2022-11-22,Branch A,Home & Lifestyle,141,528.58
+2022-11-23,Branch A,Electronics,42,1076.83
+2022-11-23,Branch C,Fashion,109,393.79
+2022-11-23,Branch C,Health & Beauty,12,306.05
+2022-11-24,Branch C,Food & Beverages,27,640.19
+2022-11-24,Branch A,Electronics,85,893.78
+2022-11-25,Branch C,Health & Beauty,127,250.44
+2022-11-25,Branch B,Fashion,27,527.62
+2022-11-25,Branch A,Electronics,76,989.51
+2022-11-26,Branch A,Fashion,86,727.01
+2022-11-26,Branch C,Health & Beauty,21,337.18
+2022-11-26,Branch A,Food & Beverages,49,872.06
+2022-11-26,Branch C,Fashion,133,447.31
+2022-11-27,Branch A,Food & Beverages,76,687.15
+2022-11-27,Branch B,Electronics,145,1179.43
+2022-11-28,Branch A,Fashion,136,443.71
+2022-11-28,Branch C,Fashion,75,336.0
+2022-11-28,Branch C,Home & Lifestyle,27,363.0
+2022-11-28,Branch C,Electronics,79,939.08
+2022-11-29,Branch B,Fashion,12,502.0
+2022-11-30,Branch B,Fashion,143,431.04
+2022-11-30,Branch B,Home & Lifestyle,71,369.8
+2022-11-30,Branch B,Home & Lifestyle,122,425.11
+2022-11-30,Branch B,Electronics,105,1056.14
+2022-11-30,Branch C,Food & Beverages,82,475.75
+2022-12-01,Branch B,Home & Lifestyle,21,523.71
+2022-12-01,Branch A,Electronics,120,1400.26
+2022-12-02,Branch A,Home & Lifestyle,121,632.72
+2022-12-02,Branch A,Food & Beverages,137,954.5
+2022-12-02,Branch C,Health & Beauty,21,401.1
+2022-12-03,Branch B,Food & Beverages,76,946.87
+2022-12-03,Branch A,Home & Lifestyle,5,800.93
+2022-12-03,Branch C,Electronics,44,1409.34
+2022-12-04,Branch A,Home & Lifestyle,103,898.28
+2022-12-04,Branch B,Electronics,115,1416.9
+2022-12-05,Branch A,Health & Beauty,19,677.88
+2022-12-05,Branch B,Health & Beauty,65,532.87
+2022-12-06,Branch B,Electronics,80,1137.13
+2022-12-06,Branch A,Food & Beverages,32,845.51
+2022-12-06,Branch A,Food & Beverages,123,995.63
+2022-12-07,Branch C,Home & Lifestyle,101,455.0
+2022-12-08,Branch B,Home & Lifestyle,59,501.74
+2022-12-08,Branch B,Food & Beverages,31,617.36
+2022-12-08,Branch A,Home & Lifestyle,41,538.81
+2022-12-09,Branch A,Home & Lifestyle,34,481.55
+2022-12-09,Branch B,Fashion,111,556.0
+2022-12-10,Branch A,Home & Lifestyle,101,883.02
+2022-12-10,Branch A,Fashion,83,1239.72
+2022-12-10,Branch A,Food & Beverages,75,839.74
+2022-12-11,Branch B,Electronics,39,1589.98
+2022-12-13,Branch C,Home & Lifestyle,18,429.58
+2022-12-14,Branch A,Fashion,132,566.4
+2022-12-14,Branch C,Electronics,41,955.59
+2022-12-14,Branch A,Electronics,15,1744.76
+2022-12-15,Branch C,Home & Lifestyle,106,457.69
+2022-12-15,Branch A,Home & Lifestyle,115,621.44
+2022-12-15,Branch B,Home & Lifestyle,75,538.64
+2022-12-16,Branch B,Food & Beverages,62,1007.73
+2022-12-16,Branch B,Electronics,145,1639.16
+2022-12-18,Branch A,Health & Beauty,44,880.49
+2022-12-18,Branch C,Food & Beverages,16,1021.5
+2022-12-18,Branch C,Food & Beverages,125,947.2
+2022-12-18,Branch A,Electronics,134,1461.05
+2022-12-18,Branch C,Health & Beauty,141,571.56
+2022-12-18,Branch C,Food & Beverages,83,800.6
+2022-12-18,Branch C,Food & Beverages,47,905.91
+2022-12-18,Branch C,Food & Beverages,134,843.13
+2022-12-19,Branch C,Home & Lifestyle,87,462.54
+2022-12-19,Branch A,Home & Lifestyle,7,803.71
+2022-12-19,Branch C,Food & Beverages,83,710.76
+2022-12-19,Branch C,Food & Beverages,143,513.66
+2022-12-19,Branch A,Electronics,28,1546.71
+2022-12-19,Branch B,Fashion,141,673.42
+2022-12-20,Branch A,Fashion,31,788.3
+2022-12-20,Branch C,Electronics,116,1135.05
+2022-12-20,Branch B,Electronics,119,815.58
+2022-12-21,Branch C,Fashion,43,631.98
+2022-12-21,Branch C,Electronics,25,903.22
+2022-12-21,Branch B,Electronics,127,1114.02
+2022-12-22,Branch B,Fashion,10,667.31
+2022-12-22,Branch B,Home & Lifestyle,63,438.12
+2022-12-22,Branch C,Electronics,95,1064.91
+2022-12-22,Branch B,Health & Beauty,54,371.02
+2022-12-23,Branch C,Home & Lifestyle,37,381.02
+2022-12-23,Branch B,Food & Beverages,147,853.4
+2022-12-23,Branch B,Electronics,87,1139.79
+2022-12-23,Branch A,Fashion,35,559.56
+2022-12-23,Branch B,Food & Beverages,117,668.2
+2022-12-25,Branch B,Fashion,38,860.27
+2022-12-25,Branch C,Electronics,74,1499.3
+2022-12-25,Branch C,Home & Lifestyle,30,487.44
+2022-12-25,Branch A,Food & Beverages,15,1026.83
+2022-12-26,Branch C,Home & Lifestyle,107,466.43
+2022-12-26,Branch C,Health & Beauty,43,349.75
+2022-12-26,Branch A,Health & Beauty,41,580.34
+2022-12-27,Branch B,Fashion,112,492.78
+2022-12-27,Branch C,Fashion,111,434.84
+2022-12-29,Branch A,Health & Beauty,76,608.09
+2022-12-29,Branch C,Fashion,18,501.68
+2022-12-29,Branch C,Fashion,44,654.29
+2022-12-30,Branch A,Health & Beauty,113,618.99
+2022-12-30,Branch A,Electronics,112,1364.69
+2023-01-02,Branch B,Home & Lifestyle,73,456.46
+2023-01-02,Branch C,Health & Beauty,45,325.74
+2023-01-03,Branch B,Fashion,42,410.44
+2023-01-03,Branch B,Home & Lifestyle,129,364.99
+2023-01-03,Branch A,Fashion,39,572.34
+2023-01-03,Branch B,Home & Lifestyle,72,341.83
+2023-01-04,Branch A,Electronics,127,1019.49
+2023-01-04,Branch C,Home & Lifestyle,26,307.87
+2023-01-04,Branch C,Electronics,114,749.21
+2023-01-05,Branch B,Home & Lifestyle,147,433.67
+2023-01-05,Branch A,Electronics,8,1590.53
+2023-01-05,Branch B,Health & Beauty,140,283.18
+2023-01-05,Branch C,Home & Lifestyle,99,285.35
+2023-01-05,Branch A,Home & Lifestyle,144,402.91
+2023-01-06,Branch A,Health & Beauty,114,405.58
+2023-01-06,Branch B,Home & Lifestyle,13,319.23
+2023-01-06,Branch A,Electronics,84,967.27
+2023-01-06,Branch C,Fashion,118,412.29
+2023-01-06,Branch C,Fashion,44,395.23
+2023-01-08,Branch B,Health & Beauty,89,394.68
+2023-01-09,Branch A,Home & Lifestyle,56,378.2
+2023-01-10,Branch A,Fashion,18,523.23
+2023-01-10,Branch B,Health & Beauty,87,329.26
+2023-01-10,Branch C,Health & Beauty,125,348.48
+2023-01-10,Branch A,Fashion,113,560.1
+2023-01-10,Branch A,Fashion,8,565.5
+2023-01-12,Branch A,Electronics,31,1084.7
+2023-01-12,Branch C,Health & Beauty,61,321.79
+2023-01-12,Branch C,Electronics,26,644.75
+2023-01-13,Branch C,Electronics,102,716.25
+2023-01-13,Branch B,Food & Beverages,114,526.91
+2023-01-14,Branch A,Food & Beverages,57,781.03
+2023-01-14,Branch A,Health & Beauty,148,380.62
+2023-01-14,Branch A,Electronics,65,1418.8
+2023-01-15,Branch A,Home & Lifestyle,14,547.29
+2023-01-15,Branch B,Health & Beauty,73,322.75
+2023-01-15,Branch B,Electronics,52,1263.92
+2023-01-16,Branch B,Food & Beverages,40,597.94
+2023-01-16,Branch A,Health & Beauty,45,400.38
+2023-01-16,Branch B,Electronics,60,1043.54
+2023-01-16,Branch A,Electronics,35,1096.29
+2023-01-17,Branch A,Electronics,82,822.66
+2023-01-17,Branch B,Fashion,92,447.21
+2023-01-17,Branch B,Fashion,109,530.59
+2023-01-18,Branch B,Food & Beverages,96,405.68
+2023-01-18,Branch A,Fashion,148,525.36
+2023-01-18,Branch A,Electronics,140,1019.89
+2023-01-19,Branch A,Health & Beauty,28,447.01
+2023-01-20,Branch B,Health & Beauty,102,331.42
+2023-01-20,Branch C,Home & Lifestyle,52,277.14
+2023-01-20,Branch A,Food & Beverages,125,591.18
+2023-01-20,Branch B,Food & Beverages,28,491.91
+2023-01-20,Branch C,Electronics,141,647.19
+2023-01-21,Branch B,Health & Beauty,122,383.99
+2023-01-21,Branch B,Fashion,69,312.7
+2023-01-22,Branch A,Fashion,76,660.0
+2023-01-22,Branch A,Fashion,127,598.63
+2023-01-23,Branch C,Fashion,16,363.07
+2023-01-23,Branch B,Health & Beauty,32,314.57
+2023-01-24,Branch C,Health & Beauty,132,285.59
+2023-01-24,Branch B,Electronics,42,732.13
+2023-01-24,Branch C,Fashion,126,334.01
+2023-01-25,Branch B,Home & Lifestyle,96,305.26
+2023-01-25,Branch B,Fashion,143,427.15
+2023-01-25,Branch C,Health & Beauty,104,275.62
+2023-01-25,Branch A,Home & Lifestyle,69,498.55
+2023-01-26,Branch B,Fashion,85,454.81
+2023-01-26,Branch A,Food & Beverages,68,683.44
+2023-01-26,Branch B,Home & Lifestyle,59,309.42
+2023-01-26,Branch C,Electronics,123,820.68
+2023-01-26,Branch B,Food & Beverages,126,495.14
+2023-01-27,Branch B,Fashion,101,325.3
+2023-01-27,Branch B,Electronics,20,1079.55
+2023-01-27,Branch C,Health & Beauty,63,267.14
+2023-01-28,Branch C,Health & Beauty,59,360.2
+2023-01-28,Branch A,Health & Beauty,14,539.22
+2023-01-28,Branch A,Food & Beverages,114,735.74
+2023-01-28,Branch C,Fashion,126,347.94
+2023-01-29,Branch B,Home & Lifestyle,138,449.93
+2023-01-29,Branch B,Home & Lifestyle,146,569.31
+2023-01-29,Branch C,Health & Beauty,25,258.78
+2023-01-30,Branch B,Home & Lifestyle,124,412.84
+2023-01-30,Branch A,Electronics,110,1259.82
+2023-01-30,Branch A,Health & Beauty,139,331.61
+2023-01-30,Branch B,Health & Beauty,13,231.8
+2023-01-31,Branch C,Health & Beauty,131,268.16
+2023-01-31,Branch B,Food & Beverages,77,633.24
+2023-01-31,Branch B,Fashion,47,347.02
+2023-02-02,Branch C,Fashion,146,465.18
+2023-02-02,Branch B,Health & Beauty,11,314.19
+2023-02-02,Branch A,Home & Lifestyle,67,525.81
+2023-02-02,Branch C,Electronics,97,820.56
+2023-02-03,Branch C,Home & Lifestyle,89,338.19
+2023-02-03,Branch C,Food & Beverages,28,472.1
+2023-02-04,Branch B,Food & Beverages,104,462.42
+2023-02-05,Branch C,Electronics,41,876.75
+2023-02-06,Branch A,Home & Lifestyle,119,491.55
+2023-02-06,Branch B,Food & Beverages,66,493.36
+2023-02-08,Branch C,Health & Beauty,122,320.3
+2023-02-09,Branch C,Home & Lifestyle,55,403.82
+2023-02-09,Branch B,Food & Beverages,102,497.33
+2023-02-10,Branch C,Electronics,64,781.27
+2023-02-10,Branch A,Food & Beverages,15,709.52
+2023-02-10,Branch C,Home & Lifestyle,12,387.13
+2023-02-10,Branch B,Food & Beverages,60,549.28
+2023-02-11,Branch B,Home & Lifestyle,7,470.94
+2023-02-12,Branch A,Home & Lifestyle,37,724.21
+2023-02-13,Branch A,Electronics,136,952.87
+2023-02-13,Branch C,Electronics,117,696.21
+2023-02-13,Branch B,Food & Beverages,107,309.23
+2023-02-14,Branch C,Fashion,103,327.53
+2023-02-15,Branch B,Fashion,51,519.51
+2023-02-15,Branch A,Food & Beverages,98,441.53
+2023-02-16,Branch B,Food & Beverages,130,425.29
+2023-02-17,Branch C,Electronics,99,707.66
+2023-02-17,Branch C,Electronics,32,606.31
+2023-02-17,Branch C,Electronics,146,676.12
+2023-02-18,Branch A,Electronics,61,1296.08
+2023-02-18,Branch A,Health & Beauty,62,429.21
+2023-02-18,Branch B,Food & Beverages,147,810.3
+2023-02-18,Branch B,Fashion,103,627.13
+2023-02-20,Branch B,Electronics,129,935.52
+2023-02-20,Branch A,Health & Beauty,138,385.39
+2023-02-20,Branch C,Health & Beauty,137,315.92
+2023-02-20,Branch B,Fashion,146,448.4
+2023-02-23,Branch B,Health & Beauty,6,316.84
+2023-02-24,Branch C,Home & Lifestyle,143,354.34
+2023-02-24,Branch C,Electronics,33,569.8
+2023-02-25,Branch C,Home & Lifestyle,98,483.35
+2023-02-26,Branch C,Fashion,60,420.31
+2023-02-26,Branch C,Fashion,78,433.21
+2023-02-27,Branch C,Home & Lifestyle,41,334.6
+2023-02-27,Branch A,Health & Beauty,22,410.31
+2023-02-27,Branch A,Food & Beverages,51,766.72
+2023-02-27,Branch A,Health & Beauty,57,392.4
+2023-02-27,Branch B,Health & Beauty,82,312.45
+2023-02-28,Branch A,Health & Beauty,137,515.7
+2023-02-28,Branch B,Fashion,94,532.66
+2023-02-28,Branch B,Fashion,107,433.4
+2023-02-28,Branch C,Health & Beauty,146,248.44
+2023-02-28,Branch B,Fashion,30,370.83
+2023-02-28,Branch A,Health & Beauty,40,451.63
+2023-02-28,Branch A,Home & Lifestyle,61,505.18
+2023-02-28,Branch A,Fashion,65,449.4
+2023-02-28,Branch C,Home & Lifestyle,128,316.28
+2023-02-28,Branch B,Electronics,20,797.98
+2023-03-01,Branch A,Home & Lifestyle,123,500.5
+2023-03-01,Branch B,Food & Beverages,128,619.18
+2023-03-01,Branch A,Home & Lifestyle,36,481.49
+2023-03-02,Branch C,Food & Beverages,85,397.2
+2023-03-02,Branch A,Health & Beauty,38,360.86
+2023-03-02,Branch B,Electronics,46,1019.4
+2023-03-03,Branch A,Health & Beauty,77,339.27
+2023-03-03,Branch C,Fashion,37,428.39
+2023-03-04,Branch A,Electronics,37,1725.05
+2023-03-05,Branch A,Home & Lifestyle,35,595.41
+2023-03-06,Branch B,Electronics,119,791.8
+2023-03-06,Branch A,Electronics,63,1219.56
+2023-03-06,Branch C,Electronics,17,593.21
+2023-03-06,Branch A,Fashion,43,537.51
+2023-03-06,Branch B,Food & Beverages,41,568.08
+2023-03-07,Branch B,Food & Beverages,140,550.85
+2023-03-07,Branch C,Food & Beverages,138,493.09
+2023-03-07,Branch B,Food & Beverages,115,531.56
+2023-03-08,Branch B,Electronics,79,1053.57
+2023-03-08,Branch C,Home & Lifestyle,108,257.46
+2023-03-09,Branch A,Home & Lifestyle,32,500.12
+2023-03-10,Branch A,Fashion,56,482.56
+2023-03-10,Branch B,Fashion,18,427.75
+2023-03-10,Branch C,Fashion,26,372.14
+2023-03-11,Branch C,Fashion,40,502.48
+2023-03-11,Branch A,Fashion,51,575.04
+2023-03-11,Branch C,Fashion,103,503.58
+2023-03-12,Branch A,Electronics,127,1309.95
+2023-03-12,Branch A,Health & Beauty,137,390.67
+2023-03-12,Branch C,Fashion,127,517.13
+2023-03-12,Branch A,Home & Lifestyle,62,620.1
+2023-03-14,Branch B,Food & Beverages,102,663.43
+2023-03-14,Branch C,Electronics,71,858.6
+2023-03-14,Branch B,Electronics,100,877.56
+2023-03-15,Branch C,Electronics,22,627.85
+2023-03-15,Branch A,Food & Beverages,85,654.48
+2023-03-16,Branch A,Fashion,102,424.1
+2023-03-16,Branch B,Health & Beauty,68,361.33
+2023-03-16,Branch C,Home & Lifestyle,147,332.04
+2023-03-16,Branch C,Food & Beverages,29,479.17
+2023-03-16,Branch A,Fashion,73,467.19
+2023-03-17,Branch A,Food & Beverages,30,835.31
+2023-03-17,Branch A,Electronics,129,719.57
+2023-03-17,Branch A,Home & Lifestyle,45,491.72
+2023-03-18,Branch A,Electronics,85,1493.65
+2023-03-19,Branch C,Home & Lifestyle,105,476.47
+2023-03-20,Branch C,Health & Beauty,128,219.91
+2023-03-21,Branch C,Health & Beauty,92,274.63
+2023-03-22,Branch C,Electronics,144,785.25
+2023-03-22,Branch B,Electronics,121,987.03
+2023-03-22,Branch A,Home & Lifestyle,74,494.8
+2023-03-23,Branch C,Fashion,139,449.95
+2023-03-23,Branch C,Home & Lifestyle,73,285.68
+2023-03-24,Branch B,Health & Beauty,46,317.69
+2023-03-25,Branch C,Food & Beverages,64,661.2
+2023-03-25,Branch A,Fashion,98,725.94
+2023-03-25,Branch C,Electronics,140,986.56
+2023-03-25,Branch B,Food & Beverages,109,734.82
+2023-03-26,Branch A,Home & Lifestyle,60,601.85
+2023-03-26,Branch A,Fashion,82,751.67
+2023-03-27,Branch B,Fashion,123,383.21
+2023-03-27,Branch B,Electronics,78,922.65
+2023-03-27,Branch A,Electronics,65,1095.68
+2023-03-28,Branch A,Home & Lifestyle,98,470.13
+2023-03-29,Branch B,Health & Beauty,135,353.44
+2023-03-29,Branch A,Health & Beauty,130,386.61
+2023-03-30,Branch C,Food & Beverages,17,537.87
+2023-03-30,Branch C,Home & Lifestyle,114,266.53
+2023-03-31,Branch B,Health & Beauty,97,369.19
+2023-03-31,Branch C,Food & Beverages,128,574.18
+2023-03-31,Branch A,Electronics,12,1393.87
+2023-04-01,Branch B,Electronics,150,701.16
+2023-04-01,Branch C,Home & Lifestyle,88,315.45
+2023-04-02,Branch A,Electronics,117,1247.21
+2023-04-02,Branch B,Food & Beverages,88,703.19
+2023-04-02,Branch C,Fashion,47,479.7
+2023-04-02,Branch B,Fashion,123,625.02
+2023-04-02,Branch A,Food & Beverages,67,930.21
+2023-04-03,Branch C,Fashion,93,345.06
+2023-04-03,Branch C,Electronics,24,745.07
+2023-04-04,Branch A,Food & Beverages,80,657.65
+2023-04-05,Branch A,Fashion,51,627.68
+2023-04-05,Branch B,Home & Lifestyle,32,394.29
+2023-04-05,Branch A,Food & Beverages,52,663.92
+2023-04-06,Branch C,Health & Beauty,116,316.78
+2023-04-06,Branch C,Fashion,104,429.34
+2023-04-06,Branch C,Electronics,71,631.2
+2023-04-06,Branch B,Food & Beverages,89,573.24
+2023-04-06,Branch B,Health & Beauty,75,351.5
+2023-04-07,Branch A,Health & Beauty,121,380.59
+2023-04-07,Branch A,Fashion,150,486.64
+2023-04-07,Branch B,Health & Beauty,49,294.38
+2023-04-07,Branch B,Home & Lifestyle,134,386.26
+2023-04-07,Branch B,Health & Beauty,52,353.18
+2023-04-08,Branch A,Food & Beverages,99,704.57
+2023-04-08,Branch A,Food & Beverages,80,850.97
+2023-04-08,Branch B,Health & Beauty,48,421.41
+2023-04-08,Branch C,Health & Beauty,16,332.82
+2023-04-09,Branch B,Fashion,5,558.03
+2023-04-09,Branch B,Home & Lifestyle,139,659.88
+2023-04-09,Branch A,Health & Beauty,110,424.35
+2023-04-10,Branch B,Fashion,25,490.24
+2023-04-10,Branch A,Home & Lifestyle,111,387.09
+2023-04-10,Branch B,Home & Lifestyle,112,499.67
+2023-04-10,Branch B,Health & Beauty,99,288.46
+2023-04-10,Branch C,Electronics,46,638.25
+2023-04-10,Branch C,Fashion,89,458.79
+2023-04-10,Branch A,Food & Beverages,45,656.6
+2023-04-11,Branch B,Electronics,102,837.29
+2023-04-11,Branch B,Home & Lifestyle,6,277.51
+2023-04-11,Branch B,Home & Lifestyle,126,301.04
+2023-04-11,Branch B,Health & Beauty,108,307.89
+2023-04-11,Branch A,Electronics,69,1106.51
+2023-04-11,Branch B,Electronics,5,693.98
+2023-04-11,Branch A,Food & Beverages,87,637.05
+2023-04-12,Branch B,Home & Lifestyle,54,310.09
+2023-04-12,Branch C,Home & Lifestyle,113,379.6
+2023-04-12,Branch A,Home & Lifestyle,46,372.2
+2023-04-12,Branch A,Home & Lifestyle,128,348.88
+2023-04-12,Branch B,Health & Beauty,66,396.45
+2023-04-13,Branch A,Health & Beauty,109,402.86
+2023-04-13,Branch C,Food & Beverages,148,347.17
+2023-04-14,Branch A,Electronics,56,1524.89
+2023-04-14,Branch A,Electronics,51,1002.61
+2023-04-14,Branch A,Health & Beauty,95,412.95
+2023-04-14,Branch C,Food & Beverages,15,425.16
+2023-04-14,Branch A,Food & Beverages,105,598.89
+2023-04-14,Branch C,Health & Beauty,96,309.49
+2023-04-14,Branch A,Electronics,32,1161.89
+2023-04-14,Branch A,Health & Beauty,82,402.14
+2023-04-14,Branch C,Health & Beauty,81,224.02
+2023-04-14,Branch B,Food & Beverages,7,502.41
+2023-04-15,Branch B,Health & Beauty,92,410.48
+2023-04-15,Branch B,Health & Beauty,6,443.36
+2023-04-15,Branch C,Home & Lifestyle,43,421.43
+2023-04-15,Branch C,Food & Beverages,29,591.77
+2023-04-15,Branch C,Home & Lifestyle,30,477.95
+2023-04-16,Branch C,Electronics,14,880.23
+2023-04-16,Branch B,Home & Lifestyle,34,427.39
+2023-04-17,Branch B,Health & Beauty,75,416.39
+2023-04-17,Branch A,Food & Beverages,38,686.33
+2023-04-17,Branch B,Electronics,63,877.14
+2023-04-18,Branch C,Health & Beauty,96,294.0
+2023-04-18,Branch C,Electronics,122,684.25
+2023-04-18,Branch A,Fashion,80,501.83
+2023-04-18,Branch B,Fashion,133,478.3
+2023-04-19,Branch B,Electronics,147,878.09
+2023-04-19,Branch B,Food & Beverages,114,442.71
+2023-04-19,Branch B,Food & Beverages,138,541.44
+2023-04-19,Branch B,Electronics,83,939.53
+2023-04-19,Branch C,Electronics,10,830.12
+2023-04-19,Branch A,Fashion,52,551.31
+2023-04-20,Branch A,Fashion,18,496.41
+2023-04-20,Branch C,Fashion,28,282.82
+2023-04-20,Branch C,Home & Lifestyle,113,312.07
+2023-04-21,Branch C,Fashion,36,451.27
+2023-04-21,Branch A,Home & Lifestyle,68,469.01
+2023-04-21,Branch B,Home & Lifestyle,131,382.96
+2023-04-21,Branch C,Home & Lifestyle,28,270.3
+2023-04-22,Branch C,Food & Beverages,58,568.54
+2023-04-22,Branch C,Health & Beauty,28,386.64
+2023-04-22,Branch B,Health & Beauty,73,507.52
+2023-04-23,Branch B,Fashion,35,576.3
+2023-04-23,Branch C,Home & Lifestyle,93,467.61
+2023-04-23,Branch C,Health & Beauty,15,324.39
+2023-04-23,Branch A,Electronics,120,1126.28
+2023-04-24,Branch A,Home & Lifestyle,141,400.19
+2023-04-24,Branch C,Health & Beauty,27,308.48
+2023-04-24,Branch B,Electronics,132,944.53
+2023-04-25,Branch C,Food & Beverages,97,604.61
+2023-04-25,Branch A,Health & Beauty,62,455.65
+2023-04-27,Branch A,Health & Beauty,69,543.83
+2023-04-27,Branch A,Home & Lifestyle,18,395.48
+2023-04-28,Branch A,Home & Lifestyle,148,435.13
+2023-04-28,Branch C,Health & Beauty,68,235.95
+2023-04-28,Branch B,Electronics,28,986.01
+2023-04-29,Branch A,Home & Lifestyle,35,627.27
+2023-04-29,Branch C,Food & Beverages,143,724.05
+2023-04-30,Branch A,Electronics,106,1436.12
+2023-04-30,Branch B,Food & Beverages,53,605.06
+2023-04-30,Branch C,Food & Beverages,149,625.26
+2023-04-30,Branch C,Health & Beauty,26,310.53
+2023-05-01,Branch C,Home & Lifestyle,94,330.92
+2023-05-01,Branch C,Health & Beauty,57,287.66
+2023-05-01,Branch B,Home & Lifestyle,42,382.34
+2023-05-02,Branch C,Food & Beverages,34,464.93
+2023-05-02,Branch A,Electronics,89,725.14
+2023-05-03,Branch A,Food & Beverages,48,620.86
+2023-05-03,Branch C,Food & Beverages,145,367.94
+2023-05-03,Branch B,Food & Beverages,106,473.7
+2023-05-04,Branch B,Health & Beauty,6,320.17
+2023-05-05,Branch B,Fashion,22,521.57
+2023-05-06,Branch B,Health & Beauty,77,401.35
+2023-05-06,Branch B,Electronics,52,1040.36
+2023-05-07,Branch B,Home & Lifestyle,75,416.85
+2023-05-08,Branch C,Health & Beauty,129,338.93
+2023-05-08,Branch A,Fashion,20,531.32
+2023-05-09,Branch A,Electronics,22,1035.72
+2023-05-09,Branch C,Health & Beauty,143,323.58
+2023-05-09,Branch A,Health & Beauty,110,368.08
+2023-05-09,Branch C,Food & Beverages,133,372.39
+2023-05-10,Branch B,Health & Beauty,121,161.85
+2023-05-10,Branch A,Fashion,81,454.72
+2023-05-10,Branch A,Fashion,29,586.31
+2023-05-11,Branch C,Home & Lifestyle,78,303.61
+2023-05-11,Branch B,Electronics,93,915.59
+2023-05-11,Branch A,Electronics,122,1067.24
+2023-05-11,Branch B,Food & Beverages,61,555.97
+2023-05-11,Branch C,Home & Lifestyle,84,292.15
+2023-05-12,Branch C,Electronics,19,664.85
+2023-05-12,Branch A,Home & Lifestyle,13,443.88
+2023-05-12,Branch A,Health & Beauty,103,351.79
+2023-05-13,Branch A,Fashion,91,732.55
+2023-05-14,Branch C,Home & Lifestyle,49,407.9
+2023-05-14,Branch C,Food & Beverages,49,500.01
+2023-05-15,Branch A,Electronics,71,819.64
+2023-05-15,Branch C,Fashion,25,395.5
+2023-05-15,Branch A,Fashion,117,492.66
+2023-05-15,Branch A,Food & Beverages,72,648.15
+2023-05-15,Branch A,Electronics,116,860.63
+2023-05-16,Branch A,Food & Beverages,149,650.99
+2023-05-16,Branch A,Food & Beverages,97,490.28
+2023-05-16,Branch A,Home & Lifestyle,126,547.87
+2023-05-16,Branch C,Fashion,50,323.5
+2023-05-16,Branch C,Fashion,122,419.08
+2023-05-16,Branch B,Food & Beverages,28,548.32
+2023-05-17,Branch B,Health & Beauty,47,367.36
+2023-05-17,Branch B,Health & Beauty,9,255.73
+2023-05-18,Branch A,Home & Lifestyle,76,334.26
+2023-05-18,Branch A,Electronics,146,1010.79
+2023-05-18,Branch A,Electronics,82,985.13
+2023-05-18,Branch A,Food & Beverages,19,648.57
+2023-05-20,Branch C,Electronics,49,1113.26
+2023-05-21,Branch C,Fashion,62,450.53
+2023-05-21,Branch A,Home & Lifestyle,124,420.34
+2023-05-22,Branch C,Food & Beverages,28,487.44
+2023-05-22,Branch B,Food & Beverages,66,494.47
+2023-05-23,Branch B,Fashion,65,380.77
+2023-05-23,Branch A,Food & Beverages,130,426.5
+2023-05-24,Branch A,Fashion,89,552.29
+2023-05-24,Branch A,Electronics,24,1122.97
+2023-05-24,Branch A,Health & Beauty,138,368.47
+2023-05-24,Branch B,Home & Lifestyle,97,428.62
+2023-05-25,Branch C,Health & Beauty,64,259.39
+2023-05-25,Branch C,Home & Lifestyle,61,258.78
+2023-05-25,Branch B,Food & Beverages,125,563.54
+2023-05-26,Branch B,Fashion,13,439.46
+2023-05-27,Branch A,Home & Lifestyle,91,470.46
+2023-05-27,Branch C,Food & Beverages,82,476.26
+2023-05-27,Branch C,Home & Lifestyle,23,423.5
+2023-05-28,Branch A,Food & Beverages,14,1073.96
+2023-05-28,Branch A,Health & Beauty,92,564.99
+2023-05-28,Branch A,Health & Beauty,144,556.49
+2023-05-28,Branch C,Electronics,18,740.49
+2023-05-29,Branch B,Health & Beauty,39,313.7
+2023-05-29,Branch C,Fashion,20,277.82
+2023-05-30,Branch A,Electronics,82,1094.03
+2023-05-30,Branch C,Health & Beauty,44,261.82
+2023-05-30,Branch C,Health & Beauty,19,255.74
+2023-05-30,Branch B,Health & Beauty,103,289.95
+2023-05-30,Branch C,Fashion,100,230.46
+2023-05-31,Branch C,Fashion,75,364.65
+2023-05-31,Branch A,Health & Beauty,148,420.77
+2023-06-01,Branch B,Fashion,68,394.1
+2023-06-01,Branch B,Home & Lifestyle,76,324.4
+2023-06-01,Branch B,Health & Beauty,141,303.98
+2023-06-02,Branch A,Fashion,24,500.09
+2023-06-02,Branch A,Electronics,69,838.57
+2023-06-02,Branch B,Electronics,20,910.88
+2023-06-02,Branch A,Home & Lifestyle,142,313.37
+2023-06-03,Branch C,Electronics,6,750.53
+2023-06-03,Branch C,Electronics,8,947.98
+2023-06-04,Branch A,Electronics,123,1381.21
+2023-06-04,Branch C,Food & Beverages,108,477.59
+2023-06-04,Branch C,Home & Lifestyle,10,370.79
+2023-06-04,Branch A,Fashion,58,754.33
+2023-06-05,Branch A,Food & Beverages,56,578.49
+2023-06-05,Branch C,Health & Beauty,121,159.4
+2023-06-05,Branch A,Health & Beauty,22,364.96
+2023-06-05,Branch A,Home & Lifestyle,49,402.32
+2023-06-05,Branch A,Fashion,32,559.71
+2023-06-06,Branch C,Electronics,111,673.93
+2023-06-06,Branch A,Food & Beverages,8,705.24
+2023-06-07,Branch C,Food & Beverages,140,323.36
+2023-06-07,Branch A,Electronics,94,873.69
+2023-06-08,Branch C,Electronics,17,678.0
+2023-06-08,Branch B,Fashion,40,440.89
+2023-06-08,Branch A,Health & Beauty,142,372.08
+2023-06-08,Branch C,Home & Lifestyle,44,380.24
+2023-06-09,Branch B,Health & Beauty,130,356.79
+2023-06-10,Branch C,Health & Beauty,12,358.3
+2023-06-10,Branch A,Electronics,71,1541.07
+2023-06-11,Branch A,Health & Beauty,143,434.66
+2023-06-11,Branch A,Electronics,129,1190.12
+2023-06-11,Branch A,Health & Beauty,29,528.54
+2023-06-11,Branch A,Fashion,45,637.26
+2023-06-11,Branch A,Food & Beverages,47,764.81
+2023-06-11,Branch C,Fashion,129,469.43
+2023-06-12,Branch A,Food & Beverages,84,697.08
+2023-06-12,Branch B,Food & Beverages,107,683.43
+2023-06-12,Branch A,Food & Beverages,65,717.39
+2023-06-13,Branch C,Health & Beauty,48,300.54
+2023-06-14,Branch C,Electronics,77,754.96
+2023-06-14,Branch C,Electronics,47,868.36
+2023-06-14,Branch B,Food & Beverages,68,449.23
+2023-06-15,Branch B,Fashion,125,408.01
+2023-06-15,Branch B,Home & Lifestyle,35,315.84
+2023-06-15,Branch C,Home & Lifestyle,53,377.64
+2023-06-15,Branch A,Electronics,6,1177.94
+2023-06-16,Branch B,Health & Beauty,136,285.33
+2023-06-17,Branch C,Fashion,131,480.43
+2023-06-17,Branch C,Home & Lifestyle,91,507.9
+2023-06-17,Branch B,Health & Beauty,85,346.0
+2023-06-18,Branch C,Electronics,10,1041.49
+2023-06-18,Branch A,Electronics,128,1222.08
+2023-06-18,Branch B,Health & Beauty,75,407.37
+2023-06-19,Branch B,Food & Beverages,16,603.82
+2023-06-20,Branch C,Home & Lifestyle,29,248.58
+2023-06-20,Branch A,Electronics,109,1119.2
+2023-06-20,Branch B,Fashion,118,287.96
+2023-06-20,Branch C,Health & Beauty,98,333.82
+2023-06-20,Branch B,Electronics,57,977.35
+2023-06-20,Branch C,Food & Beverages,67,457.59
+2023-06-21,Branch C,Home & Lifestyle,84,389.26
+2023-06-21,Branch C,Food & Beverages,49,414.0
+2023-06-21,Branch C,Home & Lifestyle,102,287.72
+2023-06-21,Branch C,Fashion,146,267.66
+2023-06-21,Branch A,Electronics,24,1045.05
+2023-06-22,Branch C,Food & Beverages,138,374.05
+2023-06-22,Branch B,Health & Beauty,33,285.5
+2023-06-23,Branch B,Fashion,23,341.35
+2023-06-23,Branch C,Home & Lifestyle,70,305.74
+2023-06-23,Branch C,Home & Lifestyle,95,350.49
+2023-06-23,Branch B,Food & Beverages,100,496.99
+2023-06-23,Branch A,Food & Beverages,126,621.93
+2023-06-24,Branch B,Home & Lifestyle,58,485.87
+2023-06-24,Branch B,Food & Beverages,89,641.25
+2023-06-24,Branch C,Electronics,16,814.28
+2023-06-25,Branch A,Electronics,86,1310.61
+2023-06-25,Branch B,Health & Beauty,56,411.45
+2023-06-26,Branch B,Home & Lifestyle,7,285.91
+2023-06-26,Branch A,Food & Beverages,82,653.33
+2023-06-27,Branch B,Fashion,85,514.56
+2023-06-28,Branch A,Fashion,80,532.01
+2023-06-28,Branch A,Electronics,114,1040.77
+2023-06-28,Branch A,Fashion,112,635.03
+2023-06-28,Branch A,Home & Lifestyle,87,401.03
+2023-06-29,Branch C,Fashion,8,393.5
+2023-06-29,Branch B,Fashion,119,367.84
+2023-06-29,Branch C,Food & Beverages,28,477.13
+2023-06-29,Branch B,Health & Beauty,68,331.33
+2023-06-30,Branch B,Fashion,110,269.64
+2023-06-30,Branch B,Fashion,35,417.0
+2023-06-30,Branch B,Home & Lifestyle,95,383.22
+2023-06-30,Branch B,Home & Lifestyle,81,297.08
+2023-07-01,Branch B,Food & Beverages,14,516.5
+2023-07-01,Branch C,Food & Beverages,61,612.84
+2023-07-01,Branch A,Electronics,125,1169.75
+2023-07-01,Branch C,Health & Beauty,46,304.26
+2023-07-02,Branch B,Food & Beverages,122,550.89
+2023-07-02,Branch C,Electronics,41,904.82
+2023-07-03,Branch C,Fashion,65,332.59
+2023-07-03,Branch A,Electronics,68,928.36
+2023-07-03,Branch B,Health & Beauty,120,255.07
+2023-07-03,Branch B,Fashion,72,365.33
+2023-07-03,Branch B,Home & Lifestyle,98,233.97
+2023-07-03,Branch B,Electronics,82,658.4
+2023-07-03,Branch A,Health & Beauty,89,316.11
+2023-07-04,Branch A,Food & Beverages,115,556.69
+2023-07-04,Branch A,Electronics,88,902.4
+2023-07-05,Branch B,Health & Beauty,62,349.3
+2023-07-05,Branch C,Food & Beverages,21,406.4
+2023-07-05,Branch C,Food & Beverages,83,405.81
+2023-07-05,Branch B,Home & Lifestyle,37,197.99
+2023-07-06,Branch C,Home & Lifestyle,61,310.46
+2023-07-06,Branch C,Health & Beauty,98,191.31
+2023-07-07,Branch C,Health & Beauty,88,253.99
+2023-07-07,Branch B,Home & Lifestyle,133,359.79
+2023-07-07,Branch C,Home & Lifestyle,14,351.67
+2023-07-07,Branch B,Fashion,25,390.63
+2023-07-08,Branch A,Food & Beverages,103,840.68
+2023-07-08,Branch A,Home & Lifestyle,93,466.64
+2023-07-08,Branch B,Food & Beverages,38,797.09
+2023-07-09,Branch A,Electronics,120,1242.47
+2023-07-09,Branch A,Fashion,100,745.01
+2023-07-10,Branch C,Electronics,34,737.16
+2023-07-10,Branch C,Fashion,53,317.14
+2023-07-10,Branch B,Fashion,20,339.28
+2023-07-10,Branch A,Health & Beauty,40,400.93
+2023-07-11,Branch C,Food & Beverages,50,410.67
+2023-07-11,Branch A,Home & Lifestyle,131,475.67
+2023-07-13,Branch B,Electronics,31,952.33
+2023-07-14,Branch C,Electronics,80,608.05
+2023-07-14,Branch B,Food & Beverages,127,537.51
+2023-07-15,Branch A,Food & Beverages,22,776.48
+2023-07-15,Branch B,Home & Lifestyle,147,377.37
+2023-07-16,Branch B,Home & Lifestyle,41,529.03
+2023-07-16,Branch B,Health & Beauty,126,297.12
+2023-07-17,Branch C,Food & Beverages,34,392.43
+2023-07-17,Branch B,Home & Lifestyle,94,321.29
+2023-07-17,Branch A,Food & Beverages,82,542.23
+2023-07-18,Branch B,Electronics,121,883.47
+2023-07-18,Branch A,Electronics,125,1105.19
+2023-07-18,Branch B,Electronics,110,629.85
+2023-07-18,Branch C,Electronics,97,465.13
+2023-07-18,Branch C,Food & Beverages,46,494.03
+2023-07-18,Branch C,Electronics,81,672.21
+2023-07-18,Branch B,Food & Beverages,27,606.57
+2023-07-18,Branch C,Electronics,70,611.02
+2023-07-19,Branch A,Fashion,53,385.93
+2023-07-20,Branch A,Food & Beverages,69,589.14
+2023-07-21,Branch C,Electronics,113,700.34
+2023-07-21,Branch C,Health & Beauty,36,218.66
+2023-07-21,Branch B,Food & Beverages,103,445.65
+2023-07-21,Branch C,Fashion,62,314.9
+2023-07-21,Branch A,Fashion,67,462.35
+2023-07-21,Branch C,Home & Lifestyle,77,218.37
+2023-07-22,Branch A,Fashion,53,505.02
+2023-07-23,Branch A,Fashion,50,638.43
+2023-07-23,Branch A,Fashion,130,606.47
+2023-07-23,Branch A,Fashion,78,676.23
+2023-07-23,Branch C,Fashion,31,449.67
+2023-07-23,Branch B,Fashion,55,438.17
+2023-07-24,Branch B,Health & Beauty,46,286.74
+2023-07-24,Branch A,Home & Lifestyle,53,422.06
+2023-07-24,Branch C,Home & Lifestyle,68,259.09
+2023-07-24,Branch A,Home & Lifestyle,148,430.08
+2023-07-24,Branch B,Food & Beverages,93,436.28
+2023-07-25,Branch C,Health & Beauty,114,241.06
+2023-07-25,Branch C,Health & Beauty,104,287.53
+2023-07-26,Branch C,Electronics,117,633.01
+2023-07-26,Branch C,Fashion,99,381.55
+2023-07-26,Branch C,Home & Lifestyle,61,359.46
+2023-07-26,Branch C,Food & Beverages,7,352.46
+2023-07-26,Branch C,Home & Lifestyle,111,275.41
+2023-07-27,Branch B,Electronics,37,559.5
+2023-07-29,Branch C,Health & Beauty,40,336.07
+2023-07-29,Branch A,Health & Beauty,118,653.86
+2023-07-29,Branch C,Home & Lifestyle,68,342.22
+2023-07-29,Branch B,Fashion,139,519.08
+2023-07-30,Branch C,Food & Beverages,106,496.11
+2023-07-30,Branch A,Electronics,66,1334.22
+2023-07-30,Branch B,Food & Beverages,110,759.47
+2023-07-30,Branch C,Electronics,40,881.83
+2023-07-30,Branch C,Fashion,109,392.53
+2023-07-31,Branch C,Health & Beauty,101,216.2
+2023-08-01,Branch A,Home & Lifestyle,53,420.61
+2023-08-01,Branch B,Home & Lifestyle,67,328.85
+2023-08-01,Branch B,Food & Beverages,126,507.54
+2023-08-01,Branch A,Food & Beverages,145,637.99
+2023-08-01,Branch A,Food & Beverages,25,473.7
+2023-08-01,Branch A,Health & Beauty,29,338.57
+2023-08-02,Branch A,Food & Beverages,146,492.37
+2023-08-02,Branch C,Fashion,91,294.57
+2023-08-02,Branch A,Health & Beauty,81,226.14
+2023-08-03,Branch C,Electronics,85,555.43
+2023-08-03,Branch A,Home & Lifestyle,15,406.59
+2023-08-03,Branch B,Electronics,126,688.13
+2023-08-03,Branch A,Electronics,141,764.12
+2023-08-03,Branch C,Food & Beverages,132,339.92
+2023-08-03,Branch C,Fashion,22,378.15
+2023-08-04,Branch A,Food & Beverages,129,510.17
+2023-08-04,Branch A,Home & Lifestyle,94,407.77
+2023-08-05,Branch C,Food & Beverages,90,446.08
+2023-08-05,Branch A,Health & Beauty,86,272.05
+2023-08-05,Branch C,Health & Beauty,49,315.51
+2023-08-06,Branch C,Fashion,51,446.18
+2023-08-06,Branch C,Food & Beverages,30,382.57
+2023-08-06,Branch A,Food & Beverages,88,672.67
+2023-08-07,Branch C,Health & Beauty,97,244.71
+2023-08-07,Branch C,Electronics,116,655.33
+2023-08-08,Branch C,Home & Lifestyle,11,268.13
+2023-08-09,Branch B,Health & Beauty,110,215.0
+2023-08-09,Branch C,Health & Beauty,102,168.6
+2023-08-09,Branch A,Home & Lifestyle,63,473.48
+2023-08-09,Branch C,Home & Lifestyle,42,258.68
+2023-08-09,Branch C,Fashion,44,375.74
+2023-08-10,Branch C,Electronics,23,505.22
+2023-08-10,Branch C,Food & Beverages,53,259.44
+2023-08-10,Branch B,Home & Lifestyle,29,429.93
+2023-08-10,Branch A,Food & Beverages,47,570.02
+2023-08-11,Branch A,Fashion,16,456.86
+2023-08-11,Branch C,Food & Beverages,63,450.31
+2023-08-11,Branch B,Fashion,79,465.73
+2023-08-12,Branch B,Electronics,10,1065.76
+2023-08-12,Branch A,Fashion,71,796.04
+2023-08-12,Branch B,Fashion,52,476.98
+2023-08-12,Branch A,Home & Lifestyle,130,509.7
+2023-08-13,Branch A,Electronics,46,1301.94
+2023-08-13,Branch A,Food & Beverages,90,786.93
+2023-08-13,Branch B,Fashion,6,508.72
+2023-08-13,Branch B,Electronics,49,998.77
+2023-08-14,Branch A,Fashion,27,486.28
+2023-08-14,Branch C,Food & Beverages,43,374.4
+2023-08-14,Branch C,Home & Lifestyle,49,293.61
+2023-08-14,Branch B,Food & Beverages,19,562.42
+2023-08-14,Branch A,Electronics,16,757.25
+2023-08-15,Branch C,Electronics,111,572.4
+2023-08-15,Branch A,Food & Beverages,16,501.82
+2023-08-15,Branch C,Electronics,65,607.66
+2023-08-15,Branch A,Home & Lifestyle,129,397.1
+2023-08-15,Branch C,Health & Beauty,46,225.2
+2023-08-15,Branch B,Health & Beauty,87,254.92
+2023-08-15,Branch C,Electronics,18,551.94
+2023-08-16,Branch B,Electronics,129,958.05
+2023-08-16,Branch A,Food & Beverages,113,442.0
+2023-08-16,Branch A,Home & Lifestyle,18,387.97
+2023-08-17,Branch A,Home & Lifestyle,43,382.11
+2023-08-17,Branch A,Food & Beverages,14,606.26
+2023-08-17,Branch C,Electronics,124,522.14
+2023-08-17,Branch B,Home & Lifestyle,18,313.1
+2023-08-17,Branch B,Home & Lifestyle,87,268.49
+2023-08-18,Branch C,Health & Beauty,40,197.43
+2023-08-19,Branch C,Electronics,39,1006.68
+2023-08-19,Branch A,Health & Beauty,86,377.91
+2023-08-19,Branch C,Fashion,44,504.85
+2023-08-19,Branch A,Health & Beauty,30,437.72
+2023-08-20,Branch A,Health & Beauty,70,412.95
+2023-08-20,Branch C,Home & Lifestyle,16,352.12
+2023-08-20,Branch B,Home & Lifestyle,134,423.2
+2023-08-21,Branch B,Electronics,61,664.77
+2023-08-22,Branch C,Fashion,80,293.09
+2023-08-22,Branch B,Food & Beverages,89,408.61
+2023-08-23,Branch B,Food & Beverages,116,380.95
+2023-08-23,Branch A,Food & Beverages,96,502.53
+2023-08-25,Branch A,Electronics,95,912.58
+2023-08-25,Branch C,Health & Beauty,111,197.77
+2023-08-25,Branch C,Fashion,43,243.93
+2023-08-25,Branch C,Food & Beverages,137,310.68
+2023-08-25,Branch C,Food & Beverages,41,385.0
+2023-08-26,Branch B,Health & Beauty,21,409.55
+2023-08-26,Branch C,Health & Beauty,61,349.62
+2023-08-26,Branch B,Food & Beverages,49,543.51
+2023-08-27,Branch C,Fashion,94,370.28
+2023-08-27,Branch C,Home & Lifestyle,77,380.48
+2023-08-28,Branch A,Food & Beverages,146,487.57
+2023-08-28,Branch C,Health & Beauty,121,344.48
+2023-08-28,Branch B,Food & Beverages,12,561.03
+2023-08-28,Branch A,Fashion,10,431.93
+2023-08-29,Branch C,Health & Beauty,119,237.22
+2023-08-29,Branch A,Food & Beverages,34,577.76
+2023-08-30,Branch C,Health & Beauty,145,324.89
+2023-08-30,Branch C,Fashion,88,290.27
+2023-08-30,Branch C,Food & Beverages,116,423.59
+2023-08-31,Branch C,Home & Lifestyle,145,234.26
+2023-08-31,Branch A,Fashion,104,449.52
+2023-08-31,Branch B,Home & Lifestyle,135,221.95
+2023-09-01,Branch A,Fashion,17,598.75
+2023-09-02,Branch C,Food & Beverages,84,576.2
+2023-09-02,Branch C,Electronics,14,1020.51
+2023-09-02,Branch C,Home & Lifestyle,28,264.81
+2023-09-02,Branch C,Home & Lifestyle,78,460.01
+2023-09-02,Branch A,Health & Beauty,108,295.63
+2023-09-03,Branch A,Food & Beverages,44,721.31
+2023-09-03,Branch C,Food & Beverages,63,499.35
+2023-09-03,Branch A,Health & Beauty,11,448.78
+2023-09-04,Branch C,Fashion,78,309.97
+2023-09-04,Branch B,Health & Beauty,46,201.01
+2023-09-04,Branch B,Home & Lifestyle,105,324.81
+2023-09-04,Branch A,Food & Beverages,145,526.46
+2023-09-04,Branch C,Electronics,49,531.04
+2023-09-05,Branch A,Fashion,87,389.12
+2023-09-06,Branch C,Food & Beverages,77,344.17
+2023-09-06,Branch C,Electronics,128,610.28
+2023-09-06,Branch C,Health & Beauty,22,214.44
+2023-09-06,Branch A,Home & Lifestyle,87,432.04
+2023-09-06,Branch C,Health & Beauty,22,220.81
+2023-09-07,Branch B,Electronics,85,879.57
+2023-09-07,Branch B,Electronics,40,714.93
+2023-09-08,Branch A,Home & Lifestyle,51,335.15
+2023-09-08,Branch C,Food & Beverages,67,410.31
+2023-09-09,Branch C,Home & Lifestyle,81,357.47
+2023-09-09,Branch A,Food & Beverages,50,654.61
+2023-09-09,Branch A,Home & Lifestyle,55,474.14
+2023-09-09,Branch C,Food & Beverages,63,496.8
+2023-09-10,Branch A,Health & Beauty,80,394.07
+2023-09-11,Branch B,Food & Beverages,28,507.54
+2023-09-12,Branch A,Electronics,18,742.19
+2023-09-12,Branch A,Fashion,99,342.39
+2023-09-12,Branch A,Home & Lifestyle,132,406.41
+2023-09-13,Branch C,Food & Beverages,103,427.89
+2023-09-13,Branch C,Home & Lifestyle,64,150.42
+2023-09-13,Branch C,Home & Lifestyle,62,360.71
+2023-09-13,Branch B,Fashion,145,332.39
+2023-09-14,Branch B,Health & Beauty,18,258.62
+2023-09-14,Branch A,Electronics,117,1075.04
+2023-09-14,Branch B,Fashion,74,314.66
+2023-09-16,Branch C,Fashion,33,399.9
+2023-09-17,Branch C,Fashion,91,448.9
+2023-09-17,Branch C,Health & Beauty,117,361.92
+2023-09-18,Branch B,Fashion,64,248.36
+2023-09-18,Branch C,Fashion,114,254.34
+2023-09-18,Branch C,Electronics,90,681.77
+2023-09-18,Branch C,Food & Beverages,51,484.36
+2023-09-18,Branch C,Home & Lifestyle,148,284.76
+2023-09-18,Branch B,Electronics,12,687.86
+2023-09-19,Branch B,Fashion,56,328.01
+2023-09-19,Branch A,Home & Lifestyle,31,288.19
+2023-09-19,Branch B,Fashion,57,309.28
+2023-09-19,Branch C,Fashion,37,295.74
+2023-09-20,Branch A,Home & Lifestyle,41,361.45
+2023-09-21,Branch A,Health & Beauty,92,393.99
+2023-09-21,Branch C,Food & Beverages,118,291.61
+2023-09-21,Branch C,Home & Lifestyle,141,315.5
+2023-09-22,Branch C,Food & Beverages,39,320.47
+2023-09-22,Branch B,Health & Beauty,111,300.68
+2023-09-23,Branch A,Health & Beauty,57,426.4
+2023-09-23,Branch C,Fashion,124,393.45
+2023-09-23,Branch A,Food & Beverages,9,575.86
+2023-09-23,Branch B,Fashion,16,491.76
+2023-09-24,Branch B,Electronics,90,961.21
+2023-09-25,Branch B,Electronics,130,579.94
+2023-09-25,Branch C,Food & Beverages,132,378.71
+2023-09-25,Branch C,Home & Lifestyle,128,260.32
+2023-09-26,Branch A,Electronics,98,911.91
+2023-09-26,Branch B,Health & Beauty,32,234.17
+2023-09-26,Branch A,Health & Beauty,38,370.32
+2023-09-27,Branch A,Electronics,7,876.46
+2023-09-27,Branch A,Fashion,149,455.14
+2023-09-28,Branch A,Electronics,8,756.84
+2023-09-28,Branch A,Electronics,21,893.12
+2023-09-28,Branch B,Fashion,75,285.92
+2023-09-29,Branch A,Health & Beauty,37,340.58
+2023-10-01,Branch B,Home & Lifestyle,31,368.57
+2023-10-01,Branch C,Home & Lifestyle,72,458.02
+2023-10-01,Branch A,Home & Lifestyle,17,770.28
+2023-10-01,Branch A,Fashion,16,673.68
+2023-10-01,Branch C,Home & Lifestyle,35,396.4
+2023-10-01,Branch A,Fashion,135,588.81
+2023-10-02,Branch C,Electronics,93,569.75
+2023-10-03,Branch B,Fashion,108,332.13
+2023-10-03,Branch A,Food & Beverages,96,701.5
+2023-10-03,Branch B,Health & Beauty,133,261.91
+2023-10-03,Branch C,Electronics,130,940.93
+2023-10-04,Branch A,Health & Beauty,139,426.45
+2023-10-04,Branch A,Food & Beverages,9,646.67
+2023-10-05,Branch C,Food & Beverages,84,464.37
+2023-10-05,Branch B,Health & Beauty,117,321.8
+2023-10-05,Branch A,Electronics,111,977.72
+2023-10-05,Branch A,Home & Lifestyle,71,458.67
+2023-10-05,Branch C,Electronics,82,609.94
+2023-10-05,Branch A,Fashion,90,652.28
+2023-10-05,Branch B,Home & Lifestyle,90,458.26
+2023-10-06,Branch C,Home & Lifestyle,111,290.33
+2023-10-06,Branch B,Fashion,149,479.39
+2023-10-07,Branch C,Food & Beverages,145,666.73
+2023-10-08,Branch C,Electronics,129,980.1
+2023-10-08,Branch B,Fashion,85,501.25
+2023-10-08,Branch A,Health & Beauty,79,637.97
+2023-10-08,Branch C,Food & Beverages,102,542.73
+2023-10-09,Branch C,Electronics,63,922.65
+2023-10-09,Branch C,Home & Lifestyle,116,229.9
+2023-10-09,Branch A,Health & Beauty,21,413.01
+2023-10-09,Branch C,Electronics,21,853.95
+2023-10-09,Branch A,Health & Beauty,91,349.79
+2023-10-10,Branch C,Fashion,45,315.22
+2023-10-10,Branch A,Health & Beauty,58,448.94
+2023-10-11,Branch C,Electronics,144,759.33
+2023-10-11,Branch B,Electronics,66,851.39
+2023-10-12,Branch B,Food & Beverages,139,512.99
+2023-10-12,Branch C,Home & Lifestyle,23,427.66
+2023-10-12,Branch B,Electronics,16,911.2
+2023-10-12,Branch C,Fashion,18,380.54
+2023-10-13,Branch B,Electronics,109,859.74
+2023-10-13,Branch B,Food & Beverages,125,449.37
+2023-10-14,Branch A,Electronics,119,1455.2
+2023-10-16,Branch B,Food & Beverages,64,604.1
+2023-10-16,Branch B,Electronics,134,811.92
+2023-10-16,Branch B,Health & Beauty,97,268.44
+2023-10-16,Branch A,Food & Beverages,30,631.02
+2023-10-16,Branch C,Health & Beauty,146,245.71
+2023-10-17,Branch B,Electronics,121,785.72
+2023-10-17,Branch C,Home & Lifestyle,55,334.46
+2023-10-17,Branch A,Food & Beverages,75,706.65
+2023-10-18,Branch C,Home & Lifestyle,44,413.86
+2023-10-19,Branch C,Fashion,100,358.16
+2023-10-19,Branch B,Electronics,146,809.27
+2023-10-20,Branch C,Fashion,52,408.17
+2023-10-20,Branch B,Food & Beverages,18,439.53
+2023-10-20,Branch C,Home & Lifestyle,67,431.01
+2023-10-21,Branch A,Home & Lifestyle,125,509.46
+2023-10-21,Branch B,Health & Beauty,72,451.56
+2023-10-21,Branch A,Food & Beverages,127,884.7
+2023-10-21,Branch A,Fashion,127,743.1
+2023-10-21,Branch C,Fashion,139,432.66
+2023-10-21,Branch B,Fashion,65,710.34
+2023-10-23,Branch C,Fashion,89,370.71
+2023-10-23,Branch A,Health & Beauty,31,394.9
+2023-10-23,Branch B,Electronics,58,859.2
+2023-10-23,Branch B,Food & Beverages,106,599.69
+2023-10-23,Branch A,Home & Lifestyle,32,542.98
+2023-10-24,Branch C,Food & Beverages,76,477.67
+2023-10-24,Branch B,Health & Beauty,28,278.45
+2023-10-24,Branch A,Food & Beverages,68,773.98
+2023-10-24,Branch B,Fashion,61,544.14
+2023-10-24,Branch C,Fashion,135,258.67
+2023-10-24,Branch A,Fashion,44,478.15
+2023-10-25,Branch A,Health & Beauty,11,525.42
+2023-10-25,Branch B,Fashion,110,431.91
+2023-10-25,Branch C,Home & Lifestyle,77,271.32
+2023-10-25,Branch A,Home & Lifestyle,7,497.89
+2023-10-25,Branch A,Fashion,99,499.07
+2023-10-25,Branch C,Fashion,65,397.29
+2023-10-25,Branch C,Food & Beverages,149,416.7
+2023-10-25,Branch A,Health & Beauty,73,354.84
+2023-10-26,Branch A,Fashion,79,452.97
+2023-10-26,Branch A,Food & Beverages,127,614.6
+2023-10-26,Branch A,Electronics,41,1059.43
+2023-10-27,Branch B,Health & Beauty,148,370.29
+2023-10-27,Branch C,Home & Lifestyle,73,358.51
+2023-10-27,Branch B,Home & Lifestyle,58,318.79
+2023-10-27,Branch A,Food & Beverages,38,774.98
+2023-10-28,Branch B,Health & Beauty,75,424.3
+2023-10-28,Branch C,Home & Lifestyle,112,524.32
+2023-10-28,Branch A,Electronics,141,1288.84
+2023-10-28,Branch B,Health & Beauty,34,337.79
+2023-10-29,Branch A,Home & Lifestyle,111,449.31
+2023-10-29,Branch C,Health & Beauty,81,286.68
+2023-10-29,Branch A,Electronics,87,1523.23
+2023-10-30,Branch B,Home & Lifestyle,10,382.16
+2023-10-30,Branch C,Electronics,71,752.54
+2023-10-30,Branch C,Food & Beverages,28,491.1
+2023-10-30,Branch C,Health & Beauty,141,315.96
+2023-11-01,Branch C,Electronics,111,433.29
+2023-11-01,Branch A,Electronics,105,1273.55
+2023-11-01,Branch B,Food & Beverages,50,546.68
+2023-11-02,Branch A,Health & Beauty,27,318.99
+2023-11-02,Branch A,Food & Beverages,125,622.42
+2023-11-02,Branch C,Fashion,123,302.86
+2023-11-02,Branch A,Electronics,109,1082.83
+2023-11-02,Branch A,Fashion,109,447.54
+2023-11-03,Branch A,Health & Beauty,68,382.97
+2023-11-04,Branch B,Fashion,34,446.49
+2023-11-04,Branch B,Home & Lifestyle,11,394.06
+2023-11-04,Branch A,Home & Lifestyle,50,622.12
+2023-11-06,Branch C,Electronics,122,720.43
+2023-11-06,Branch B,Electronics,7,998.13
+2023-11-06,Branch C,Fashion,53,441.82
+2023-11-07,Branch B,Home & Lifestyle,47,419.57
+2023-11-07,Branch B,Food & Beverages,6,525.31
+2023-11-08,Branch B,Health & Beauty,58,351.98
+2023-11-08,Branch A,Health & Beauty,66,477.44
+2023-11-08,Branch B,Home & Lifestyle,9,382.91
+2023-11-09,Branch B,Home & Lifestyle,38,316.4
+2023-11-09,Branch A,Food & Beverages,17,664.44
+2023-11-09,Branch A,Electronics,25,928.13
+2023-11-10,Branch A,Food & Beverages,114,726.35
+2023-11-10,Branch A,Fashion,40,459.55
+2023-11-10,Branch A,Home & Lifestyle,47,565.92
+2023-11-10,Branch B,Home & Lifestyle,14,504.66
+2023-11-10,Branch A,Health & Beauty,79,421.89
+2023-11-11,Branch C,Electronics,126,1061.84
+2023-11-11,Branch A,Health & Beauty,72,477.34
+2023-11-11,Branch A,Electronics,134,1890.18
+2023-11-13,Branch A,Fashion,104,578.49
+2023-11-13,Branch C,Health & Beauty,101,271.24
+2023-11-15,Branch C,Home & Lifestyle,86,378.92
+2023-11-16,Branch B,Fashion,66,398.86
+2023-11-16,Branch C,Fashion,47,454.96
+2023-11-16,Branch B,Food & Beverages,106,493.19
+2023-11-17,Branch C,Electronics,66,714.94
+2023-11-17,Branch B,Health & Beauty,122,336.38
+2023-11-17,Branch C,Health & Beauty,73,287.45
+2023-11-17,Branch A,Health & Beauty,40,418.35
+2023-11-18,Branch C,Home & Lifestyle,28,362.64
+2023-11-18,Branch A,Health & Beauty,89,495.51
+2023-11-18,Branch B,Home & Lifestyle,85,552.13
+2023-11-18,Branch A,Health & Beauty,73,541.95
+2023-11-19,Branch C,Fashion,98,619.0
+2023-11-20,Branch B,Fashion,14,310.87
+2023-11-20,Branch B,Home & Lifestyle,15,392.13
+2023-11-20,Branch A,Health & Beauty,133,349.48
+2023-11-21,Branch C,Food & Beverages,53,353.61
+2023-11-21,Branch C,Food & Beverages,20,404.1
+2023-11-21,Branch B,Health & Beauty,82,297.97
+2023-11-21,Branch A,Fashion,83,518.35
+2023-11-22,Branch B,Fashion,31,503.63
+2023-11-22,Branch A,Fashion,30,602.84
+2023-11-22,Branch A,Electronics,66,1250.28
+2023-11-22,Branch C,Home & Lifestyle,78,327.72
+2023-11-23,Branch B,Fashion,58,461.6
+2023-11-23,Branch C,Health & Beauty,54,277.22
+2023-11-24,Branch A,Health & Beauty,14,408.91
+2023-11-24,Branch C,Fashion,147,435.59
+2023-11-24,Branch C,Home & Lifestyle,27,372.1
+2023-11-24,Branch B,Fashion,41,564.04
+2023-11-24,Branch C,Health & Beauty,118,289.27
+2023-11-24,Branch C,Electronics,128,1039.24
+2023-11-25,Branch C,Health & Beauty,150,349.37
+2023-11-26,Branch B,Home & Lifestyle,15,512.23
+2023-11-26,Branch B,Electronics,35,1179.69
+2023-11-26,Branch C,Health & Beauty,29,412.51
+2023-11-26,Branch C,Health & Beauty,111,336.27
+2023-11-27,Branch C,Electronics,12,771.16
+2023-11-27,Branch C,Home & Lifestyle,43,310.54
+2023-11-28,Branch B,Home & Lifestyle,21,335.7
+2023-11-28,Branch B,Food & Beverages,61,642.69
+2023-11-28,Branch C,Food & Beverages,142,499.68
+2023-11-28,Branch C,Food & Beverages,139,475.36
+2023-11-28,Branch B,Food & Beverages,7,779.93
+2023-11-29,Branch B,Home & Lifestyle,12,310.49
+2023-11-29,Branch A,Food & Beverages,145,638.42
+2023-11-29,Branch B,Home & Lifestyle,81,424.74
+2023-11-29,Branch A,Health & Beauty,100,495.36
+2023-11-29,Branch B,Electronics,45,1088.44
+2023-11-30,Branch C,Health & Beauty,126,204.39
+2023-11-30,Branch A,Fashion,38,643.46
+2023-11-30,Branch B,Electronics,21,798.33
+2023-11-30,Branch A,Health & Beauty,49,427.7
+2023-12-01,Branch B,Health & Beauty,95,363.58
+2023-12-02,Branch B,Health & Beauty,29,626.65
+2023-12-02,Branch C,Home & Lifestyle,40,562.01
+2023-12-02,Branch C,Health & Beauty,128,599.86
+2023-12-02,Branch A,Food & Beverages,28,1467.73
+2023-12-03,Branch B,Fashion,118,743.83
+2023-12-03,Branch C,Electronics,29,1470.22
+2023-12-03,Branch C,Fashion,88,736.47
+2023-12-04,Branch C,Food & Beverages,71,679.58
+2023-12-05,Branch A,Electronics,55,1282.24
+2023-12-06,Branch C,Food & Beverages,126,639.26
+2023-12-06,Branch B,Fashion,68,583.54
+2023-12-07,Branch B,Food & Beverages,150,719.79
+2023-12-07,Branch A,Fashion,15,787.13
+2023-12-08,Branch A,Fashion,118,743.48
+2023-12-08,Branch B,Electronics,119,1466.39
+2023-12-09,Branch A,Electronics,57,2306.54
+2023-12-09,Branch B,Health & Beauty,118,582.67
+2023-12-09,Branch A,Health & Beauty,139,633.13
+2023-12-10,Branch B,Home & Lifestyle,14,944.59
+2023-12-11,Branch A,Electronics,70,1429.69
+2023-12-11,Branch C,Fashion,60,551.79
+2023-12-12,Branch A,Fashion,23,662.65
+2023-12-12,Branch A,Electronics,136,1682.81
+2023-12-12,Branch A,Health & Beauty,24,555.43
+2023-12-12,Branch B,Fashion,149,550.84
+2023-12-12,Branch C,Electronics,62,920.15
+2023-12-13,Branch C,Food & Beverages,82,651.88
+2023-12-13,Branch C,Food & Beverages,101,611.57
+2023-12-14,Branch B,Food & Beverages,113,678.25
+2023-12-14,Branch C,Food & Beverages,45,520.11
+2023-12-14,Branch C,Health & Beauty,106,455.46
+2023-12-14,Branch A,Home & Lifestyle,19,529.6
+2023-12-14,Branch A,Fashion,119,660.21
+2023-12-15,Branch A,Fashion,131,668.83
+2023-12-15,Branch B,Fashion,107,620.47
+2023-12-15,Branch B,Electronics,22,1155.45
+2023-12-15,Branch C,Home & Lifestyle,129,550.98
+2023-12-16,Branch A,Fashion,31,1069.94
+2023-12-16,Branch C,Health & Beauty,121,419.32
+2023-12-16,Branch B,Home & Lifestyle,12,740.83
+2023-12-17,Branch B,Food & Beverages,121,1067.83
+2023-12-18,Branch B,Electronics,133,835.47
+2023-12-19,Branch C,Food & Beverages,58,844.53
+2023-12-20,Branch C,Electronics,146,1232.98
+2023-12-20,Branch C,Food & Beverages,48,777.65
+2023-12-22,Branch A,Home & Lifestyle,148,575.48
+2023-12-22,Branch C,Electronics,150,1088.5
+2023-12-22,Branch B,Food & Beverages,80,961.73
+2023-12-23,Branch A,Fashion,47,795.37
+2023-12-23,Branch C,Fashion,30,520.71
+2023-12-23,Branch A,Electronics,99,1429.35
+2023-12-23,Branch A,Fashion,86,871.51
+2023-12-23,Branch B,Food & Beverages,128,1074.14
+2023-12-24,Branch A,Home & Lifestyle,58,959.51
+2023-12-24,Branch B,Home & Lifestyle,7,537.6
+2023-12-24,Branch B,Food & Beverages,74,917.71
+2023-12-24,Branch B,Health & Beauty,35,719.32
+2023-12-25,Branch B,Home & Lifestyle,80,576.05
+2023-12-25,Branch B,Fashion,23,661.16
+2023-12-26,Branch A,Food & Beverages,60,731.1
+2023-12-26,Branch B,Fashion,139,606.08
+2023-12-26,Branch B,Home & Lifestyle,45,615.44
+2023-12-26,Branch B,Home & Lifestyle,61,470.43
+2023-12-26,Branch A,Electronics,93,1494.81
+2023-12-27,Branch C,Health & Beauty,75,415.25
+2023-12-27,Branch A,Home & Lifestyle,73,726.77
+2023-12-27,Branch B,Food & Beverages,138,907.81
+2023-12-27,Branch A,Food & Beverages,38,928.78
+2023-12-28,Branch A,Electronics,146,1287.14
+2023-12-28,Branch C,Food & Beverages,138,642.92
+2023-12-28,Branch B,Food & Beverages,35,731.65
+2023-12-28,Branch C,Fashion,39,507.05
+2023-12-29,Branch C,Health & Beauty,56,387.64
+2023-12-29,Branch B,Home & Lifestyle,106,505.25
+2023-12-29,Branch C,Fashion,47,578.06
+2023-12-30,Branch B,Food & Beverages,16,1011.47
+2023-12-30,Branch C,Fashion,34,733.55
+2023-12-30,Branch A,Electronics,106,1977.92
+2023-12-30,Branch C,Electronics,51,1424.79
+2023-12-31,Branch C,Electronics,113,1479.49
+2023-12-31,Branch B,Food & Beverages,25,769.16
+2023-12-31,Branch B,Fashion,140,816.38
+2023-12-31,Branch C,Food & Beverages,111,916.8
+2023-12-31,Branch B,Food & Beverages,81,921.82
